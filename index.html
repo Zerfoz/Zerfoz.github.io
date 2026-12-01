@@ -20,9 +20,6 @@
         extend: {
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
-          },
-          animation: {
-            'spin-slow': 'spin 8s linear infinite',
           }
         }
       }
@@ -55,7 +52,7 @@
     @keyframes fadeSlideUp {
       from {
         opacity: 0;
-        transform: translateY(10px);
+        transform: translateY(8px);
       }
       to {
         opacity: 1;
@@ -64,7 +61,7 @@
     }
 
     .tab-panel-animate {
-      animation: fadeSlideUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+      animation: fadeSlideUp 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
     /* =====================================================================
@@ -95,7 +92,7 @@
     .eq-active .eq-bar:nth-child(4) { animation: eqBounce 0.58s ease-in-out infinite 0.28s; }
 
     /* =====================================================================
-       PARALLAX MULTI-LAYER & 3D MICRO-TILT
+       PARALLAX MULTI-LAYER & 3D MICRO-TILT (POSISI AMAN, TIDAK MENABRAK TEKS)
     ===================================================================== */
     #parallax-scene {
       position: fixed;
@@ -107,7 +104,7 @@
 
     .parallax-layer {
       position: absolute;
-      inset: -8%;
+      inset: -6%;
       will-change: transform;
       transition: transform 0.12s ease-out;
     }
@@ -124,14 +121,14 @@
       position: fixed;
       top: 0;
       left: 0;
-      width: 48px;
-      height: 48px;
+      width: 40px;
+      height: 40px;
       pointer-events: none;
       z-index: 9999;
       opacity: 0;
       transform: translate3d(-100px, -100px, 0);
       transition: opacity 0.22s ease;
-      filter: drop-shadow(0 6px 10px rgba(15, 23, 42, 0.28));
+      filter: drop-shadow(0 5px 8px rgba(15, 23, 42, 0.24));
       will-change: transform;
     }
 
@@ -153,9 +150,9 @@
 
     /* Efek Percikan Klik di Mode Komik */
     @keyframes comicSparkPop {
-      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.4) rotate(-12deg); }
-      70% { opacity: 1; transform: translate(-50%, -85%) scale(1.1) rotate(6deg); }
-      100% { opacity: 0; transform: translate(-50%, -115%) scale(1.25) rotate(12deg); }
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.45) rotate(-10deg); }
+      70% { opacity: 1; transform: translate(-50%, -85%) scale(1.06) rotate(5deg); }
+      100% { opacity: 0; transform: translate(-50%, -115%) scale(1.18) rotate(10deg); }
     }
 
     .comic-click-spark {
@@ -164,7 +161,7 @@
       z-index: 9998;
       font-family: 'Bangers', cursive;
       letter-spacing: 0.08em;
-      font-size: 1.15rem;
+      font-size: 1rem;
       padding: 2px 8px;
       background: #facc15;
       color: #0f172a;
@@ -175,7 +172,7 @@
     }
 
     /* =====================================================================
-       MODE KOMIK (POP-ART HALFTONE — TERANG & GELAP/SPIDER-VERSE NOIR)
+       MODE KOMIK (POP-ART HALFTONE — TERANG & GELAP/NOIR)
     ===================================================================== */
     .comic-only-badge,
     .comic-only-block {
@@ -197,13 +194,13 @@
     html.comic-theme body {
       font-family: 'Space Grotesk', sans-serif;
       background-color: #fefce8;
-      background-image: radial-gradient(rgba(15, 23, 42, 0.14) 1.5px, transparent 1.5px);
+      background-image: radial-gradient(rgba(15, 23, 42, 0.11) 1.4px, transparent 1.4px);
       background-size: 16px 16px;
     }
 
     html.comic-theme.dark body {
       background-color: #0f0a29;
-      background-image: radial-gradient(rgba(34, 211, 238, 0.2) 1.5px, transparent 1.5px);
+      background-image: radial-gradient(rgba(34, 211, 238, 0.16) 1.4px, transparent 1.4px);
       background-size: 18px 18px;
     }
 
@@ -214,54 +211,55 @@
     }
 
     html.comic-theme .comic-card {
-      border: 3px solid #0f172a !important;
-      box-shadow: 5px 5px 0 #0f172a !important;
-      border-radius: 1.15rem !important;
+      border: 2.5px solid #0f172a !important;
+      box-shadow: 4px 4px 0 #0f172a !important;
+      border-radius: 1.25rem !important;
       background-color: #ffffff !important;
       backdrop-filter: none !important;
     }
 
     html.comic-theme.dark .comic-card {
-      border: 3px solid #facc15 !important;
-      box-shadow: 5px 5px 0 #ec4899 !important;
+      border: 2.5px solid #facc15 !important;
+      box-shadow: 4px 4px 0 #ec4899 !important;
       background-color: #1e1b4b !important;
     }
 
     html.comic-theme .comic-spotlight-wrap {
       padding: 0 !important;
       background: transparent !important;
+      box-shadow: none !important;
     }
 
     html.comic-theme .comic-btn {
-      border: 2.5px solid #0f172a !important;
-      box-shadow: 3px 3px 0 #0f172a !important;
-      border-radius: 0.9rem !important;
+      border: 2px solid #0f172a !important;
+      box-shadow: 2.5px 2.5px 0 #0f172a !important;
+      border-radius: 0.85rem !important;
       transition: transform 0.12s ease, box-shadow 0.12s ease !important;
     }
 
     html.comic-theme .comic-btn:hover {
       transform: translate(-1px, -1px);
-      box-shadow: 4px 4px 0 #0f172a !important;
+      box-shadow: 3.5px 3.5px 0 #0f172a !important;
     }
 
     html.comic-theme .comic-btn:active {
-      transform: translate(2px, 2px);
+      transform: translate(1.5px, 1.5px);
       box-shadow: 1px 1px 0 #0f172a !important;
     }
 
     html.comic-theme.dark .comic-btn {
-      border: 2.5px solid #22d3ee !important;
-      box-shadow: 3px 3px 0 #ec4899 !important;
+      border: 2px solid #22d3ee !important;
+      box-shadow: 2.5px 2.5px 0 #ec4899 !important;
     }
 
     html.comic-theme .comic-nav {
-      border: 3px solid #0f172a !important;
+      border: 2.5px solid #0f172a !important;
       box-shadow: 4px 4px 0 #0f172a !important;
       background-color: #ffffff !important;
     }
 
     html.comic-theme.dark .comic-nav {
-      border: 3px solid #facc15 !important;
+      border: 2.5px solid #facc15 !important;
       box-shadow: 4px 4px 0 #22d3ee !important;
       background-color: #1e1b4b !important;
     }
@@ -269,36 +267,20 @@
     html.comic-theme .comic-tab-active {
       background: #facc15 !important;
       color: #0f172a !important;
-      border: 2.5px solid #0f172a !important;
-      box-shadow: 3px 3px 0 #0f172a !important;
+      border: 2px solid #0f172a !important;
+      box-shadow: 2.5px 2.5px 0 #0f172a !important;
     }
 
     html.comic-theme.dark .comic-tab-active {
       background: #22d3ee !important;
       color: #0f172a !important;
-      border: 2.5px solid #facc15 !important;
-      box-shadow: 3px 3px 0 #ec4899 !important;
+      border: 2px solid #facc15 !important;
+      box-shadow: 2.5px 2.5px 0 #ec4899 !important;
     }
 
     /* =====================================================================
-       DESKTOP VIEW & MODE PREVIEW HP (OPSIONAL DI LAYAR LEBAR)
+       MODE PREVIEW HP DI LAYAR DESKTOP (SIMULASI BIO INSTAGRAM)
     ===================================================================== */
-    @media (min-width: 768px) {
-      html.comic-theme:not(.force-mobile) #profileHeaderCard {
-        border: 3px solid #0f172a !important;
-        box-shadow: 5px 5px 0 #0f172a !important;
-        border-radius: 1.5rem !important;
-        background-color: #ffffff !important;
-      }
-
-      html.comic-theme.dark:not(.force-mobile) #profileHeaderCard {
-        border: 3px solid #facc15 !important;
-        box-shadow: 5px 5px 0 #ec4899 !important;
-        background-color: #1e1b4b !important;
-      }
-    }
-
-    /* Override saat pengguna desktop memilih "Mode HP" untuk simulasi bio IG */
     html.force-mobile #appContainer {
       max-width: 480px !important;
       padding-left: 1rem !important;
@@ -309,19 +291,11 @@
     html.force-mobile #desktopGrid {
       display: flex !important;
       flex-direction: column !important;
-      gap: 0 !important;
+      gap: 1.25rem !important;
     }
 
     html.force-mobile #desktopSidebar {
       position: static !important;
-    }
-
-    html.force-mobile #profileHeaderCard {
-      background: transparent !important;
-      border: none !important;
-      box-shadow: none !important;
-      padding: 0 !important;
-      backdrop-filter: none !important;
     }
 
     html.force-mobile .desktop-only-stats,
@@ -359,49 +333,49 @@
 <body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 selection:bg-indigo-500 selection:text-white">
 
   <!-- =======================================================================
-       LATAR BELAKANG PARALLAX MULTI-LAYER (MODERN & KOMIK)
+       LATAR BELAKANG PARALLAX MULTI-LAYER (HALUS & TERPISAH DARI KONTEN)
   ======================================================================= -->
   <div id="parallax-scene" aria-hidden="true">
-    <!-- Layer 1: Kedalaman Paling Jauh (0.18) -->
-    <div class="parallax-layer" data-depth="0.18">
+    <!-- Layer 1: Kedalaman Paling Jauh (0.16) -->
+    <div class="parallax-layer" data-depth="0.16">
       <!-- Ornamen Modern -->
       <div class="modern-only-block">
         <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-indigo-500/20 dark:bg-indigo-600/20 blur-3xl"></div>
         <div class="absolute top-1/3 -right-24 w-80 h-80 rounded-full bg-cyan-400/20 dark:bg-cyan-500/15 blur-3xl"></div>
         <div class="hidden lg:block absolute -bottom-24 right-1/3 w-96 h-96 rounded-full bg-indigo-500/10 dark:bg-cyan-600/10 blur-3xl"></div>
       </div>
-      <!-- Ornamen Komik -->
-      <div class="comic-only-block">
-        <div class="absolute top-12 left-8 w-24 h-24 rounded-full bg-yellow-300/70 dark:bg-fuchsia-500/30 border-4 border-slate-900 dark:border-yellow-400"></div>
-        <div class="absolute bottom-24 right-10 w-28 h-28 rotate-12 bg-cyan-300/70 dark:bg-cyan-400/25 border-4 border-slate-900 dark:border-cyan-300"></div>
+      <!-- Ornamen Komik (Ditempatkan di tepi layar agar tidak mengganggu teks) -->
+      <div class="comic-only-block opacity-45 dark:opacity-30">
+        <div class="absolute top-8 -left-10 w-24 h-24 rounded-full bg-yellow-300 dark:bg-fuchsia-500/50 border-4 border-slate-900 dark:border-yellow-400"></div>
+        <div class="absolute bottom-16 -right-10 w-28 h-28 rotate-12 bg-cyan-300 dark:bg-cyan-400/40 border-4 border-slate-900 dark:border-cyan-300"></div>
       </div>
     </div>
 
-    <!-- Layer 2: Kedalaman Menengah (0.38) -->
-    <div class="parallax-layer" data-depth="0.38">
+    <!-- Layer 2: Kedalaman Menengah (0.32) -->
+    <div class="parallax-layer" data-depth="0.32">
       <div class="modern-only-block">
         <div class="absolute bottom-10 left-1/4 w-64 h-64 rounded-full bg-fuchsia-500/15 dark:bg-fuchsia-600/15 blur-3xl"></div>
       </div>
-      <div class="comic-only-block">
-        <svg class="absolute top-1/4 right-12 w-16 h-16 text-pink-500 dark:text-yellow-400 opacity-80" viewBox="0 0 100 100" fill="currentColor" stroke="#0f172a" stroke-width="5">
+      <div class="comic-only-block opacity-45 dark:opacity-35">
+        <svg class="hidden md:block absolute top-1/4 right-6 w-14 h-14 text-pink-500 dark:text-yellow-400" viewBox="0 0 100 100" fill="currentColor" stroke="#0f172a" stroke-width="5">
           <polygon points="50,4 62,36 96,36 68,56 79,90 50,70 21,90 32,56 4,36 38,36" />
         </svg>
-        <svg class="absolute bottom-1/3 left-10 w-14 h-14 text-indigo-500 dark:text-cyan-400 opacity-80" viewBox="0 0 100 100" fill="currentColor" stroke="#0f172a" stroke-width="5">
+        <svg class="hidden md:block absolute bottom-1/3 left-6 w-12 h-12 text-indigo-500 dark:text-cyan-400" viewBox="0 0 100 100" fill="currentColor" stroke="#0f172a" stroke-width="5">
           <polygon points="55,5 18,55 48,55 40,95 82,42 52,42" />
         </svg>
       </div>
     </div>
 
-    <!-- Layer 3: Kedalaman Terdekat (0.65) -->
-    <div class="parallax-layer" data-depth="0.65">
+    <!-- Layer 3: Kedalaman Terdekat (0.55) -->
+    <div class="parallax-layer" data-depth="0.55">
       <div class="modern-only-block">
         <div class="absolute top-28 right-1/4 w-3 h-3 rounded-full bg-cyan-400/60 shadow-lg shadow-cyan-400/50"></div>
-        <div class="absolute top-2/3 left-16 w-2.5 h-2.5 rounded-full bg-indigo-400/60 shadow-lg shadow-indigo-400/50"></div>
+        <div class="absolute top-2/3 left-12 w-2.5 h-2.5 rounded-full bg-indigo-400/60 shadow-lg shadow-indigo-400/50"></div>
         <div class="absolute bottom-1/4 right-1/3 w-2 h-2 rounded-full bg-fuchsia-400/60"></div>
       </div>
-      <div class="comic-only-block">
-        <div class="absolute top-24 left-1/3 text-xs font-extrabold px-2 py-0.5 bg-yellow-300 text-slate-900 border-2 border-slate-900 -rotate-12 shadow-[2px_2px_0_#0f172a]">BOOM!</div>
-        <div class="absolute bottom-32 left-1/4 text-xs font-extrabold px-2 py-0.5 bg-pink-400 text-white border-2 border-slate-900 rotate-12 shadow-[2px_2px_0_#0f172a]">ZAP!</div>
+      <div class="comic-only-block hidden xl:block opacity-75">
+        <div class="absolute top-28 left-8 text-[11px] font-extrabold px-2 py-0.5 bg-yellow-300 text-slate-900 border-2 border-slate-900 -rotate-12 shadow-[2px_2px_0_#0f172a]">BOOM!</div>
+        <div class="absolute bottom-24 right-8 text-[11px] font-extrabold px-2 py-0.5 bg-pink-400 text-white border-2 border-slate-900 rotate-12 shadow-[2px_2px_0_#0f172a]">ZAP!</div>
       </div>
     </div>
   </div>
@@ -429,17 +403,17 @@
   </div>
 
   <!-- =======================================================================
-       WADAH UTAMA (RESPONSIF: MOBILE 480PX & DESKTOP 2-KOLOM HINGGA 1152PX)
+       WADAH UTAMA (HP 480PX | TABLET 672PX | DESKTOP 2-KOLOM HINGGA 1152PX)
   ======================================================================= -->
-  <div id="appContainer" class="relative z-10 max-w-[480px] md:max-w-5xl xl:max-w-6xl mx-auto px-4 md:px-6 lg:px-8 pt-4 md:pt-6 pb-16 min-h-screen flex flex-col transition-all duration-300">
+  <div id="appContainer" class="relative z-10 max-w-[480px] md:max-w-2xl lg:max-w-5xl xl:max-w-6xl mx-auto px-4 md:px-6 lg:px-8 pt-4 lg:pt-6 pb-14 min-h-screen flex flex-col transition-all duration-300">
 
     <!-- =====================================================================
          TOP BAR: BRAND & BAGIKAN (KIRI) | VIEW, KOMIK & GELAP/TERANG (KANAN)
     ===================================================================== -->
-    <div class="flex items-center justify-between gap-2 mb-5 md:mb-7">
+    <div class="flex items-center justify-between gap-2 mb-5 lg:mb-6">
       <!-- Kiri: Badge Identitas Khusus Desktop + Tombol Bagikan -->
-      <div class="flex items-center gap-2.5">
-        <div id="desktopBrandCrumb" class="hidden md:inline-flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-white/80 dark:bg-slate-900/75 backdrop-blur-md border border-slate-200/80 dark:border-white/10 shadow-sm">
+      <div class="flex items-center gap-2 min-w-0">
+        <div id="desktopBrandCrumb" class="hidden lg:inline-flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-white/85 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-white/10 shadow-sm shrink-0">
           <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-cyan-400 to-fuchsia-500"></span>
           <span class="text-xs font-extrabold tracking-tight text-slate-800 dark:text-slate-100">Muh Fauzan</span>
           <span class="text-[10px] font-bold text-slate-400">•</span>
@@ -449,7 +423,7 @@
         <button
           id="sharePageBtn"
           type="button"
-          class="comic-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl text-xs font-semibold bg-white/80 dark:bg-slate-900/75 backdrop-blur-md border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 shadow-sm transition-all active:scale-95"
+          class="comic-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl text-xs font-semibold bg-white/85 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 shadow-sm transition-all active:scale-95 shrink-0"
           aria-label="Salin tautan halaman ini"
         >
           <svg class="w-4 h-4 text-indigo-500 dark:text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
@@ -460,18 +434,16 @@
       </div>
 
       <!-- Kanan: Tombol Switch Desktop/HP (Layar Lebar), Tema Desain & Mode Gelap/Terang -->
-      <div class="flex items-center gap-2">
+      <div class="flex items-center gap-2 shrink-0">
         <button
           id="viewModeBtn"
           type="button"
-          class="comic-btn hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl text-xs font-bold bg-white/80 dark:bg-slate-900/75 backdrop-blur-md border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 shadow-sm transition-all active:scale-95"
+          class="comic-btn hidden lg:inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl text-xs font-bold bg-white/85 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 shadow-sm transition-all active:scale-95"
           title="Ubah tampilan antara Desktop 2-Kolom dan Preview HP Bio IG"
         >
-          <!-- Ikon HP (tampil saat sedang di Desktop View) -->
           <svg id="iconToMobileView" class="w-4 h-4 text-indigo-500 dark:text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
           </svg>
-          <!-- Ikon Desktop (tampil saat sedang di Preview HP) -->
           <svg id="iconToDesktopView" class="w-4 h-4 text-emerald-500 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
           </svg>
@@ -481,7 +453,7 @@
         <button
           id="designThemeBtn"
           type="button"
-          class="comic-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl text-xs font-bold bg-white/80 dark:bg-slate-900/75 backdrop-blur-md border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 shadow-sm transition-all active:scale-95"
+          class="comic-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl text-xs font-bold bg-white/85 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 shadow-sm transition-all active:scale-95"
           aria-label="Ubah tema desain antara Modern dan Komik"
         >
           <svg id="iconToComic" class="w-4 h-4 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
@@ -496,14 +468,12 @@
         <button
           id="colorModeBtn"
           type="button"
-          class="comic-btn p-2 rounded-2xl bg-white/80 dark:bg-slate-900/75 backdrop-blur-md border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-amber-300 hover:bg-white dark:hover:bg-slate-800 shadow-sm transition-all active:scale-95"
+          class="comic-btn p-2 rounded-2xl bg-white/85 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-amber-300 hover:bg-white dark:hover:bg-slate-800 shadow-sm transition-all active:scale-95"
           aria-label="Ubah mode gelap atau terang"
         >
-          <!-- Ikon Matahari (Tampil saat Dark Mode) -->
           <svg id="iconSun" class="w-4 h-4 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
           </svg>
-          <!-- Ikon Bulan (Tampil saat Light Mode) -->
           <svg id="iconMoon" class="w-4 h-4 block dark:hidden text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
           </svg>
@@ -512,21 +482,21 @@
     </div>
 
     <!-- =====================================================================
-         GRID RESPONSIF: 1 KOLOM (HP) | 2 KOLOM SIDEBAR + KONTEN (DESKTOP)
+         GRID RESPONSIF: 1 KOLOM (HP/TABLET) | 2 KOLOM SIDEBAR + KONTEN (DESKTOP LG+)
     ===================================================================== -->
-    <div id="desktopGrid" class="flex-1 md:grid md:grid-cols-12 md:gap-6 lg:gap-8 md:items-start">
+    <div id="desktopGrid" class="flex-1 flex flex-col gap-5 lg:grid lg:grid-cols-12 lg:gap-7 xl:gap-8 lg:items-start">
 
       <!-- ===================================================================
-           KOLOM KIRI (DESKTOP STICKY SIDEBAR): PROFIL + MUSIC PLAYER
+           KOLOM KIRI (SIDEBAR DESKTOP): PROFIL + MUSIC PLAYER
       =================================================================== -->
-      <aside id="desktopSidebar" class="md:col-span-5 lg:col-span-4 md:sticky md:top-6 space-y-5">
+      <aside id="desktopSidebar" class="lg:col-span-4 lg:sticky lg:top-6 space-y-4">
 
-        <!-- HEADER PROFIL UTAMA -->
-        <header id="profileHeaderCard" class="text-center md:p-6 md:rounded-3xl md:bg-white/80 md:dark:bg-slate-900/75 md:backdrop-blur-xl md:border md:border-slate-200/80 md:dark:border-white/10 md:shadow-xl md:shadow-indigo-500/5 transition-all">
+        <!-- HEADER PROFIL UTAMA (TERBUNGKUS KARTU RAPI DI SEMUA UKURAN LAYAR) -->
+        <header id="profileHeaderCard" class="comic-card text-center p-5 rounded-3xl bg-white/85 dark:bg-slate-900/80 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-indigo-500/5 transition-all">
           <!-- Avatar dengan Cincin Gradien + 3D Tilt + Stiker Komik -->
-          <div class="relative inline-block mb-3.5">
+          <div class="relative inline-block mb-3 mt-1">
             <div id="avatarTilt" class="tilt-target relative p-1 rounded-full bg-gradient-to-tr from-cyan-400 via-indigo-500 to-fuchsia-500 shadow-lg shadow-indigo-500/25">
-              <div class="w-24 h-24 md:w-28 md:h-28 rounded-full overflow-hidden bg-slate-900 border-[3px] border-white dark:border-slate-950 flex items-center justify-center">
+              <div class="w-24 h-24 rounded-full overflow-hidden bg-slate-900 border-[3px] border-white dark:border-slate-950 flex items-center justify-center">
                 <img
                   id="profileAvatarImg"
                   src="foto-profil.jpg"
@@ -544,7 +514,7 @@
             </div>
 
             <!-- Stiker Komik ZAP! di Sudut Avatar -->
-            <span class="comic-only-badge absolute -top-1 -right-4 px-2 py-0.5 text-[11px] font-extrabold bg-yellow-300 text-slate-900 border-2 border-slate-900 rounded-md rotate-12 shadow-[2px_2px_0_#0f172a]">
+            <span class="comic-only-badge absolute -top-1 -right-4 px-2 py-0.5 text-[10px] font-extrabold bg-yellow-300 text-slate-900 border-2 border-slate-900 rounded-md rotate-12 shadow-[2px_2px_0_#0f172a]">
               ZAP!
             </span>
 
@@ -556,7 +526,7 @@
           </div>
 
           <!-- Nama, Handle & Badge Status -->
-          <h1 id="profileName" class="comic-title text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+          <h1 id="profileName" class="comic-title text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
             Muh Fauzan
           </h1>
           <p id="profileHandle" class="text-xs font-semibold text-indigo-600 dark:text-cyan-400 mt-0.5">
@@ -569,10 +539,10 @@
           </div>
 
           <!-- Headline & Bio Singkat -->
-          <p id="profileHeadline" class="mt-3 text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-200">
+          <p id="profileHeadline" class="mt-3 text-xs sm:text-[13px] font-bold text-slate-800 dark:text-slate-200">
             Software Engineer • 3D Creator • AI Explorer
           </p>
-          <p id="profileBio" class="mt-1.5 text-xs sm:text-[13px] leading-relaxed text-slate-600 dark:text-slate-400 max-w-sm mx-auto">
+          <p id="profileBio" class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400 max-w-sm mx-auto">
             Lulusan Teknik Informatika yang memadukan kode, visual 3D, dan eksplorasi ide bersama AI. Kreator di balik <span class="font-bold text-indigo-600 dark:text-cyan-400">NiftyGlitch</span>.
           </p>
 
@@ -580,47 +550,42 @@
           <div id="quickIconsContainer" class="mt-4 flex items-center justify-center flex-wrap gap-2"></div>
 
           <!-- Ringkasan Statistik Cepat Khusus Desktop -->
-          <div class="desktop-only-stats hidden md:grid grid-cols-3 gap-2 mt-5 pt-4 border-t border-slate-200/70 dark:border-white/[0.08]">
+          <div class="desktop-only-stats hidden lg:grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-slate-200/70 dark:border-white/[0.08]">
             <button
               type="button"
               onclick="switchTab('portofolio')"
-              class="p-2.5 rounded-2xl bg-slate-100/85 dark:bg-white/[0.05] hover:bg-indigo-500/15 dark:hover:bg-cyan-500/15 transition-colors text-center"
+              class="p-2 rounded-2xl bg-slate-100/85 dark:bg-white/[0.05] hover:bg-indigo-500/15 dark:hover:bg-cyan-500/15 transition-colors text-center"
             >
-              <p id="statPortfolioCount" class="text-base font-extrabold text-slate-900 dark:text-white">6</p>
-              <p class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Karya</p>
+              <p id="statPortfolioCount" class="text-sm font-extrabold text-slate-900 dark:text-white">6</p>
+              <p class="text-[10px] font-semibold text-slate-500 dark:text-slate-400">Karya</p>
             </button>
             <button
               type="button"
               onclick="switchTab('rekomendasi')"
-              class="p-2.5 rounded-2xl bg-slate-100/85 dark:bg-white/[0.05] hover:bg-indigo-500/15 dark:hover:bg-cyan-500/15 transition-colors text-center"
+              class="p-2 rounded-2xl bg-slate-100/85 dark:bg-white/[0.05] hover:bg-indigo-500/15 dark:hover:bg-cyan-500/15 transition-colors text-center"
             >
-              <p id="statAffiliateCount" class="text-base font-extrabold text-slate-900 dark:text-white">9</p>
-              <p class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Gear</p>
+              <p id="statAffiliateCount" class="text-sm font-extrabold text-slate-900 dark:text-white">9</p>
+              <p class="text-[10px] font-semibold text-slate-500 dark:text-slate-400">Gear</p>
             </button>
             <button
               type="button"
               onclick="toggleMusicPlaylist()"
-              class="p-2.5 rounded-2xl bg-slate-100/85 dark:bg-white/[0.05] hover:bg-indigo-500/15 dark:hover:bg-cyan-500/15 transition-colors text-center"
+              class="p-2 rounded-2xl bg-slate-100/85 dark:bg-white/[0.05] hover:bg-indigo-500/15 dark:hover:bg-cyan-500/15 transition-colors text-center"
             >
-              <p id="statMusicCount" class="text-base font-extrabold text-slate-900 dark:text-white">5</p>
-              <p class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Lagu</p>
+              <p id="statMusicCount" class="text-sm font-extrabold text-slate-900 dark:text-white">5</p>
+              <p class="text-[10px] font-semibold text-slate-500 dark:text-slate-400">Lagu</p>
             </button>
           </div>
         </header>
 
         <!-- =================================================================
-             YOUTUBE MINI MUSIC PLAYER (PERSISTEN DI SIDEBAR KIRI DESKTOP)
+             YOUTUBE MINI MUSIC PLAYER (TATA LETAK BERSIH, BEBAS DESAK-DESAKAN)
         ================================================================= -->
-        <section aria-label="Pemutar Musik Favorit" class="mb-5 md:mb-0">
-          <div class="comic-card relative rounded-3xl p-3.5 bg-white/85 dark:bg-slate-900/80 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-indigo-500/5">
-            <!-- Stiker VIBE! di Mode Komik -->
-            <span class="comic-only-badge absolute -top-2.5 right-4 px-2 py-0.5 text-[10px] font-extrabold bg-pink-500 text-white border-2 border-slate-900 rounded-md -rotate-6 shadow-[2px_2px_0_#0f172a]">
-              VIBE!
-            </span>
+        <section aria-label="Pemutar Musik Favorit">
+          <div class="comic-card rounded-3xl p-4 bg-white/85 dark:bg-slate-900/80 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-indigo-500/5">
 
-            <!-- Baris Atas: Vinyl + Info Lagu + Tombol Kontrol -->
+            <!-- Baris 1: Vinyl + Info Lagu (Lebar Penuh, Tidak Terjepit) + Badge Komik Inline -->
             <div class="flex items-center gap-3">
-              <!-- Sampul Piringan Vinyl -->
               <div class="relative shrink-0">
                 <div id="musicVinylDisc" class="w-12 h-12 rounded-full p-0.5 bg-gradient-to-tr from-cyan-400 via-indigo-500 to-fuchsia-500 shadow-md">
                   <div class="relative w-full h-full rounded-full overflow-hidden bg-slate-900 flex items-center justify-center">
@@ -636,17 +601,22 @@
                 </div>
               </div>
 
-              <!-- Judul & Artis -->
               <div class="min-w-0 flex-1">
-                <div class="flex items-center gap-1.5">
-                  <div id="musicEqIndicator" class="flex items-end gap-[2px] h-3 w-4 shrink-0">
-                    <span class="eq-bar w-[3px] rounded-full bg-indigo-500 dark:bg-cyan-400"></span>
-                    <span class="eq-bar w-[3px] rounded-full bg-cyan-500 dark:bg-fuchsia-400"></span>
-                    <span class="eq-bar w-[3px] rounded-full bg-fuchsia-500 dark:bg-indigo-400"></span>
-                    <span class="eq-bar w-[3px] rounded-full bg-indigo-500 dark:bg-cyan-400"></span>
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-1.5 min-w-0">
+                    <div id="musicEqIndicator" class="flex items-end gap-[2px] h-3 w-4 shrink-0">
+                      <span class="eq-bar w-[3px] rounded-full bg-indigo-500 dark:bg-cyan-400"></span>
+                      <span class="eq-bar w-[3px] rounded-full bg-cyan-500 dark:bg-fuchsia-400"></span>
+                      <span class="eq-bar w-[3px] rounded-full bg-fuchsia-500 dark:bg-indigo-400"></span>
+                      <span class="eq-bar w-[3px] rounded-full bg-indigo-500 dark:bg-cyan-400"></span>
+                    </div>
+                    <span id="musicStatusBadge" class="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-cyan-400 truncate">
+                      Siap Diputar • YouTube
+                    </span>
                   </div>
-                  <span id="musicStatusBadge" class="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-cyan-400 truncate">
-                    Siap Diputar • YouTube
+                  <!-- Badge VIBE! Inline (Tidak Menimpa Konten) -->
+                  <span class="comic-only-badge shrink-0 px-1.5 py-0.5 text-[9px] font-extrabold bg-pink-500 text-white border-2 border-slate-900 rounded-md -rotate-3">
+                    VIBE!
                   </span>
                 </div>
                 <p id="musicTrackTitle" class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate mt-0.5">
@@ -656,13 +626,43 @@
                   imnotvrycreative, raftheartist
                 </p>
               </div>
+            </div>
 
-              <!-- Tombol Prev / Play / Next -->
-              <div class="flex items-center gap-1 shrink-0">
+            <!-- Baris 2: Progress Bar Interaktif -->
+            <div class="mt-3 flex items-center gap-2">
+              <span id="musicCurrentTime" class="text-[10px] font-mono text-slate-500 dark:text-slate-400 w-8 shrink-0">0:00</span>
+              <div
+                id="musicProgressTrack"
+                class="relative flex-1 h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 cursor-pointer overflow-hidden"
+                title="Klik untuk lompat durasi"
+              >
+                <div id="musicProgressFill" class="h-full w-0 rounded-full bg-gradient-to-r from-indigo-500 via-cyan-400 to-fuchsia-500 transition-all duration-150"></div>
+              </div>
+              <span id="musicTotalTime" class="text-[10px] font-mono text-slate-500 dark:text-slate-400 w-8 text-right shrink-0">3:02</span>
+            </div>
+
+            <!-- Baris 3: Tombol Kontrol Musik Utama (Terpusat & Seimbang) -->
+            <div class="mt-3 flex items-center justify-between gap-2">
+              <button
+                id="musicMuteBtn"
+                type="button"
+                class="p-2 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-white/10 transition-colors"
+                aria-label="Bisukan suara"
+                title="Bisukan / Nyalakan suara"
+              >
+                <svg id="musicIconVolOn" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                </svg>
+                <svg id="musicIconVolOff" class="w-4 h-4 hidden text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15zM17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+                </svg>
+              </button>
+
+              <div class="flex items-center gap-2">
                 <button
                   id="musicPrevBtn"
                   type="button"
-                  class="p-1.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 active:scale-90 transition-all"
+                  class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 active:scale-90 transition-all"
                   aria-label="Lagu sebelumnya"
                 >
                   <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -672,7 +672,7 @@
                 <button
                   id="musicPlayPauseBtn"
                   type="button"
-                  class="comic-btn w-9 h-9 rounded-2xl bg-gradient-to-tr from-indigo-600 to-cyan-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/25 hover:brightness-110 active:scale-90 transition-all"
+                  class="comic-btn w-10 h-10 rounded-2xl bg-gradient-to-tr from-indigo-600 to-cyan-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/25 hover:brightness-110 active:scale-90 transition-all"
                   aria-label="Putar atau jeda musik"
                 >
                   <svg id="musicIconPlay" class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
@@ -685,7 +685,7 @@
                 <button
                   id="musicNextBtn"
                   type="button"
-                  class="p-1.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 active:scale-90 transition-all"
+                  class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 active:scale-90 transition-all"
                   aria-label="Lagu berikutnya"
                 >
                   <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -693,88 +693,60 @@
                   </svg>
                 </button>
               </div>
-            </div>
 
-            <!-- Progress Bar Interaktif -->
-            <div class="mt-3 flex items-center gap-2">
-              <span id="musicCurrentTime" class="text-[10px] font-mono text-slate-500 dark:text-slate-400 w-8">0:00</span>
-              <div
-                id="musicProgressTrack"
-                class="relative flex-1 h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 cursor-pointer overflow-hidden"
-                title="Klik untuk lompat durasi"
+              <a
+                id="musicOpenYtLink"
+                href="https://youtu.be/AYv_yptRIqQ?si=U8dnPWH_y0oLhacI"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="p-2 rounded-xl text-rose-500 hover:bg-rose-500/10 transition-colors"
+                title="Buka lagu di YouTube"
               >
-                <div id="musicProgressFill" class="h-full w-0 rounded-full bg-gradient-to-r from-indigo-500 via-cyan-400 to-fuchsia-500 transition-all duration-150"></div>
-              </div>
-              <span id="musicTotalTime" class="text-[10px] font-mono text-slate-500 dark:text-slate-400 w-8 text-right">3:02</span>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+              </a>
             </div>
 
-            <!-- Baris Aksi Mini: Playlist, Video Mini, Mute & Buka YouTube -->
-            <div class="mt-2.5 flex items-center justify-between gap-1.5 pt-2 border-t border-slate-200/70 dark:border-white/[0.07]">
-              <div class="flex items-center gap-1.5">
-                <button
-                  id="musicPlaylistToggleBtn"
-                  type="button"
-                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-[11px] font-semibold bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-slate-200 hover:bg-indigo-500/15 hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors"
-                >
-                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h10M4 18h6" />
-                  </svg>
-                  <span>Playlist (<span id="musicTrackCountLabel">5</span>)</span>
-                </button>
+            <!-- Baris 4: Tombol Playlist & Pratinjau Video (Grid 2 Kolom Rapi) -->
+            <div class="mt-3 pt-2.5 border-t border-slate-200/70 dark:border-white/[0.07] grid grid-cols-2 gap-2">
+              <button
+                id="musicPlaylistToggleBtn"
+                type="button"
+                class="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] font-semibold bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-slate-200 hover:bg-indigo-500/15 hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors"
+              >
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h10M4 18h6" />
+                </svg>
+                <span>Playlist (<span id="musicTrackCountLabel">5</span>)</span>
+              </button>
 
-                <button
-                  id="musicVideoToggleBtn"
-                  type="button"
-                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-[11px] font-semibold bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-slate-200 hover:bg-indigo-500/15 hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors"
-                >
-                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                  </svg>
-                  <span id="musicVideoBtnLabel">Video</span>
-                </button>
-              </div>
-
-              <div class="flex items-center gap-1">
-                <button
-                  id="musicMuteBtn"
-                  type="button"
-                  class="p-1.5 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-white/10 transition-colors"
-                  aria-label="Bisukan suara"
-                >
-                  <svg id="musicIconVolOn" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
-                  </svg>
-                  <svg id="musicIconVolOff" class="w-3.5 h-3.5 hidden text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15zM17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
-                  </svg>
-                </button>
-                <a
-                  id="musicOpenYtLink"
-                  href="https://youtu.be/AYv_yptRIqQ?si=U8dnPWH_y0oLhacI"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="p-1.5 rounded-xl text-rose-500 hover:bg-rose-500/10 transition-colors"
-                  title="Buka lagu di YouTube"
-                >
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
-                  </svg>
-                </a>
-              </div>
+              <button
+                id="musicVideoToggleBtn"
+                type="button"
+                class="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] font-semibold bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-slate-200 hover:bg-indigo-500/15 hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors"
+              >
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span id="musicVideoBtnLabel">Video</span>
+              </button>
             </div>
 
-            <!-- Container Iframe YouTube (Tersembunyi default agar hemat ruang, tampil jika tombol Video diklik) -->
-            <div id="ytVideoWrapper" class="mt-0 h-0 overflow-hidden rounded-2xl transition-all duration-300 bg-black">
-              <div id="ytPlayerMount" class="w-full aspect-video"></div>
+            <!-- Container Iframe YouTube (Rasio 16:9 Presisi) -->
+            <div id="ytVideoWrapper" class="mt-0 max-h-0 opacity-0 overflow-hidden rounded-2xl transition-all duration-300 bg-black">
+              <div class="w-full aspect-video">
+                <div id="ytPlayerMount" class="w-full h-full"></div>
+              </div>
             </div>
 
             <!-- Daftar Putar (Playlist) -->
-            <div id="musicPlaylistPanel" class="hidden mt-3 pt-2.5 border-t border-slate-200/70 dark:border-white/[0.07] space-y-1.5 max-h-56 overflow-y-auto no-scrollbar"></div>
+            <div id="musicPlaylistPanel" class="hidden mt-3 pt-2.5 border-t border-slate-200/70 dark:border-white/[0.07] space-y-1.5 max-h-52 overflow-y-auto no-scrollbar"></div>
           </div>
         </section>
 
         <!-- FOOTER KHUSUS DESKTOP (DI BAWAH SIDEBAR KIRI) -->
-        <div id="desktopFooterDesktop" class="hidden md:block pt-1 text-center">
+        <div id="desktopFooterDesktop" class="hidden lg:block pt-1 text-center">
           <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">
             &copy; 2026 Muh Fauzan • NiftyGlitch
           </p>
@@ -787,20 +759,20 @@
       <!-- ===================================================================
            KOLOM KANAN (KONTEN UTAMA): NAVIGASI 3 TAB & PANEL KONTEN
       =================================================================== -->
-      <div id="desktopMain" class="md:col-span-7 lg:col-span-8 flex flex-col min-w-0">
+      <div id="desktopMain" class="lg:col-span-8 flex flex-col min-w-0">
 
         <!-- =================================================================
              NAVIGASI 3 TAB UTAMA (STICKY)
         ================================================================= -->
-        <nav aria-label="Navigasi Utama" class="sticky top-3 md:top-6 z-30 mb-5">
-          <div class="comic-nav p-1.5 rounded-2xl bg-white/85 dark:bg-slate-900/85 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-slate-900/5 grid grid-cols-3 gap-1.5">
+        <nav aria-label="Navigasi Utama" class="sticky top-3 lg:top-6 z-30 mb-5">
+          <div class="comic-nav p-1.5 rounded-2xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-slate-900/5 grid grid-cols-3 gap-1.5">
             <button
               id="tabBtn-link"
               type="button"
               onclick="switchTab('link')"
-              class="tab-btn py-2.5 px-2 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition-all"
+              class="tab-btn py-2.5 px-1.5 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
             >
-              <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
               </svg>
               <span>Link</span>
@@ -810,9 +782,9 @@
               id="tabBtn-portofolio"
               type="button"
               onclick="switchTab('portofolio')"
-              class="tab-btn py-2.5 px-2 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition-all"
+              class="tab-btn py-2.5 px-1.5 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
             >
-              <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
               </svg>
               <span>Portofolio</span>
@@ -822,9 +794,9 @@
               id="tabBtn-rekomendasi"
               type="button"
               onclick="switchTab('rekomendasi')"
-              class="tab-btn py-2.5 px-2 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition-all"
+              class="tab-btn py-2.5 px-1.5 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
             >
-              <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
               </svg>
               <span>Rekomendasi</span>
@@ -832,7 +804,7 @@
           </div>
 
           <!-- Petunjuk Pintasan Keyboard Khusus Desktop -->
-          <div id="desktopShortcutsBar" class="hidden md:flex items-center justify-end gap-3 mt-2 px-1 text-[11px] text-slate-400 dark:text-slate-500">
+          <div id="desktopShortcutsBar" class="hidden lg:flex items-center justify-end gap-3 mt-2 px-1 text-[11px] text-slate-400 dark:text-slate-500">
             <span>Pintasan cepat:</span>
             <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 font-mono text-[10px] font-bold text-slate-600 dark:text-slate-300">1</kbd> Link</span>
             <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 font-mono text-[10px] font-bold text-slate-600 dark:text-slate-300">2</kbd> Portofolio</span>
@@ -851,36 +823,33 @@
           <section id="tabPanel-link" class="tab-panel space-y-5">
             <!-- Kartu Sorotan Khusus Akun Konten: NiftyGlitch -->
             <div id="spotlightTilt" class="tilt-target comic-spotlight-wrap p-[2px] rounded-3xl bg-gradient-to-r from-cyan-400 via-indigo-500 to-fuchsia-500 shadow-xl shadow-indigo-500/15">
-              <div class="comic-card relative overflow-hidden rounded-[22px] p-4 md:p-5 bg-white/95 dark:bg-slate-900/95">
+              <div class="comic-card relative overflow-hidden rounded-[22px] p-4 sm:p-5 bg-white/95 dark:bg-slate-900/95">
                 <!-- Glow Dekoratif Modern -->
                 <div class="modern-only-block pointer-events-none absolute -top-10 -right-10 w-36 h-36 rounded-full bg-fuchsia-500/15 blur-2xl"></div>
                 <div class="modern-only-block pointer-events-none absolute -bottom-10 -left-10 w-36 h-36 rounded-full bg-cyan-500/15 blur-2xl"></div>
 
-                <!-- Stiker Efek Suara Mode Komik -->
-                <span class="comic-only-badge absolute top-2.5 right-3 px-2 py-0.5 text-[10px] font-extrabold bg-yellow-300 text-slate-900 border-2 border-slate-900 rounded-md rotate-6 shadow-[2px_2px_0_#0f172a]">
-                  POW!
-                </span>
-                <span class="comic-only-badge absolute bottom-2.5 right-3 px-1.5 py-0.5 text-[9px] font-extrabold bg-cyan-300 text-slate-900 border-2 border-slate-900 rounded-md -rotate-3">
-                  CLICK!
-                </span>
-
-                <div class="relative flex items-start justify-between gap-3 mb-3.5">
-                  <div>
-                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider uppercase bg-gradient-to-r from-cyan-500/15 to-fuchsia-500/15 text-indigo-700 dark:text-cyan-300 border border-indigo-500/20 mb-1.5">
+                <!-- Header Kartu (Flex Rapi, Badge POW! Inline Tanpa Tumpang Tindih) -->
+                <div class="relative flex items-start justify-between gap-3 mb-4">
+                  <div class="min-w-0">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider uppercase bg-gradient-to-r from-cyan-500/15 to-fuchsia-500/15 text-indigo-700 dark:text-cyan-300 border border-indigo-500/20 mb-1.5">
                       <span class="w-1.5 h-1.5 rounded-full bg-fuchsia-500"></span>
                       <span id="brandBadgeText">AKUN KONTEN</span>
                     </span>
-                    <h2 id="brandTitle" class="comic-heading text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                    <h2 id="brandTitle" class="comic-heading text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
                       NiftyGlitch
                     </h2>
                     <p id="brandDesc" class="text-xs sm:text-[13px] text-slate-600 dark:text-slate-400 mt-0.5 max-w-lg">
                       Eksplorasi tech, AI, visual 3D &amp; ide kreatif yang bikin mikir.
                     </p>
                   </div>
+
+                  <span class="comic-only-badge shrink-0 px-2.5 py-1 text-[11px] font-extrabold bg-yellow-300 text-slate-900 border-2 border-slate-900 rounded-lg rotate-6 shadow-[2px_2px_0_#0f172a]">
+                    POW!
+                  </span>
                 </div>
 
-                <!-- Grid Tombol Media Sosial NiftyGlitch -->
-                <div id="brandSocialGrid" class="relative grid grid-cols-2 lg:grid-cols-3 gap-2"></div>
+                <!-- Grid Tombol Media Sosial NiftyGlitch (Simetris Tanpa Celah Kosong) -->
+                <div id="brandSocialGrid" class="relative grid grid-cols-2 gap-2.5"></div>
               </div>
             </div>
 
@@ -892,20 +861,20 @@
               <span class="text-[11px] font-medium text-slate-400 dark:text-slate-500">Ketuk untuk buka / salin</span>
             </div>
 
-            <!-- Daftar Link Personal & Profesional (1 Kolom HP, 2 Kolom Desktop) -->
-            <div id="socialLinksList" class="grid grid-cols-1 lg:grid-cols-2 gap-2.5 lg:gap-3"></div>
+            <!-- Daftar Link Personal & Profesional (1 Kolom HP, 2 Kolom Desktop Simetris 2x2) -->
+            <div id="socialLinksList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
 
             <!-- Kartu CTA Kolaborasi (Tanpa Nomor WA demi Privasi) -->
-            <div id="ctaCollabCard" class="comic-card rounded-3xl p-4 md:p-5 bg-gradient-to-br from-indigo-600/10 via-violet-500/10 to-cyan-500/10 border border-indigo-500/20 dark:border-indigo-400/20 text-center md:flex md:items-center md:justify-between md:text-left gap-4">
-              <div>
+            <div id="ctaCollabCard" class="comic-card rounded-3xl p-4 sm:p-5 bg-gradient-to-br from-indigo-600/10 via-violet-500/10 to-cyan-500/10 border border-indigo-500/20 dark:border-indigo-400/20 text-center xl:flex xl:items-center xl:justify-between xl:text-left gap-4">
+              <div class="min-w-0">
                 <p class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 mb-1">
                   Punya ide proyek aplikasi, 3D visual, atau kolaborasi NiftyGlitch?
                 </p>
-                <p class="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 mb-3 md:mb-0">
+                <p class="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 mb-3.5 xl:mb-0">
                   Langsung hubungi lewat email bisnis atau DM Instagram, mari kita wujudkan bareng!
                 </p>
               </div>
-              <div class="flex items-center justify-center md:justify-end flex-wrap gap-2 shrink-0">
+              <div class="flex items-center justify-center xl:justify-end flex-wrap gap-2 shrink-0">
                 <a
                   href="mailto:shiroyuuki127@gmail.com?subject=Diskusi%20Proyek%20%2F%20Kolaborasi%20-%20Muh%20Fauzan"
                   class="comic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-cyan-500 text-white text-xs font-bold shadow-md shadow-indigo-500/25 hover:brightness-110 active:scale-95 transition-all"
@@ -931,41 +900,41 @@
                PANEL 2: TAB PORTOFOLIO (FILTER + GRID + POPUP DETAIL)
           =============================================================== -->
           <section id="tabPanel-portofolio" class="tab-panel hidden space-y-4">
-            <div class="flex items-center justify-between px-1">
-              <div>
-                <h2 class="comic-heading text-lg md:text-xl font-extrabold text-slate-900 dark:text-white">
+            <div class="flex items-center justify-between gap-2 px-1">
+              <div class="min-w-0">
+                <h2 class="comic-heading text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
                   Karya &amp; Eksperimen
                 </h2>
                 <p class="text-xs text-slate-500 dark:text-slate-400">
                   Klik kartu untuk melihat detail proyek &amp; tech stack
                 </p>
               </div>
-              <span id="portfolioCountBadge" class="px-2.5 py-1 rounded-xl text-[11px] font-bold bg-indigo-500/10 text-indigo-600 dark:text-cyan-300 border border-indigo-500/20">
+              <span id="portfolioCountBadge" class="shrink-0 px-2.5 py-1 rounded-xl text-[11px] font-bold bg-indigo-500/10 text-indigo-600 dark:text-cyan-300 border border-indigo-500/20">
                 6 Karya
               </span>
             </div>
 
             <!-- Filter Kategori Portofolio -->
-            <div id="portfolioFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+            <div id="portfolioFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1"></div>
 
-            <!-- Grid Kartu Portofolio (2 Kolom HP, 3 Kolom Desktop Lebar) -->
-            <div id="portfolioGrid" class="grid grid-cols-2 xl:grid-cols-3 gap-3 lg:gap-4"></div>
+            <!-- Grid Kartu Portofolio (2 Kolom HP/Tablet, 3 Kolom Desktop Lebar) -->
+            <div id="portfolioGrid" class="grid grid-cols-2 xl:grid-cols-3 gap-3.5"></div>
           </section>
 
           <!-- ===============================================================
                PANEL 3: TAB REKOMENDASI / AFILIASI (SEARCH NOMOR + KATALOG)
           =============================================================== -->
           <section id="tabPanel-rekomendasi" class="tab-panel hidden space-y-4">
-            <div class="flex items-center justify-between px-1">
-              <div>
-                <h2 class="comic-heading text-lg md:text-xl font-extrabold text-slate-900 dark:text-white">
+            <div class="flex items-center justify-between gap-2 px-1">
+              <div class="min-w-0">
+                <h2 class="comic-heading text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
                   Rekomendasi &amp; Gear Favorit
                 </h2>
                 <p class="text-xs text-slate-500 dark:text-slate-400">
-                  Cari berdasarkan nomor dari konten (misal: <span class="font-bold text-indigo-600 dark:text-cyan-400">01</span>) atau nama barang
+                  Cari nomor dari konten (misal: <span class="font-bold text-indigo-600 dark:text-cyan-400">01</span>) atau nama barang
                 </p>
               </div>
-              <span id="affiliateCountBadge" class="px-2.5 py-1 rounded-xl text-[11px] font-bold bg-orange-500/10 text-orange-600 dark:text-orange-300 border border-orange-500/20">
+              <span id="affiliateCountBadge" class="shrink-0 px-2.5 py-1 rounded-xl text-[11px] font-bold bg-orange-500/10 text-orange-600 dark:text-orange-300 border border-orange-500/20">
                 9 Produk
               </span>
             </div>
@@ -994,13 +963,13 @@
             </div>
 
             <!-- Filter Kategori Afiliasi -->
-            <div id="affiliateFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+            <div id="affiliateFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1"></div>
 
-            <!-- Daftar Produk Afiliasi (1 Kolom HP, 2 Kolom Desktop) -->
-            <div id="affiliateList" class="grid grid-cols-1 lg:grid-cols-2 gap-3 lg:gap-3.5"></div>
+            <!-- Daftar Produk Afiliasi (1 Kolom HP, 2 Kolom Tablet/Desktop dengan Footer Full-Width) -->
+            <div id="affiliateList" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
 
             <!-- Pesan Kosong Saat Pencarian Tidak Cocok -->
-            <div id="affiliateEmptyState" class="hidden comic-card rounded-3xl p-8 text-center bg-white/80 dark:bg-slate-900/70 border border-slate-200/80 dark:border-white/10">
+            <div id="affiliateEmptyState" class="hidden comic-card rounded-3xl p-8 text-center bg-white/85 dark:bg-slate-900/75 border border-slate-200/80 dark:border-white/10">
               <p class="text-sm font-bold text-slate-700 dark:text-slate-200">Produk tidak ditemukan</p>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
                 Coba ketik nomor lain seperti <span class="font-bold">01</span> atau reset kategori ke <span class="font-bold">Semua</span>.
@@ -1015,7 +984,7 @@
             </div>
 
             <!-- Catatan Transparansi Afiliasi -->
-            <div class="rounded-2xl p-3 bg-slate-100/80 dark:bg-white/[0.04] border border-slate-200/70 dark:border-white/[0.06] text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
+            <div class="rounded-2xl p-3.5 bg-slate-100/85 dark:bg-white/[0.04] border border-slate-200/70 dark:border-white/[0.06] text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
               <span class="font-bold text-slate-700 dark:text-slate-300">Catatan:</span> Sebagian tautan di halaman ini adalah tautan afiliasi. Jika kamu membeli lewat tautan ini, aku mungkin menerima sedikit komisi tanpa biaya tambahan untukmu. Terima kasih sudah mendukung karya <span class="font-semibold">NiftyGlitch</span>!
             </div>
           </section>
@@ -1024,9 +993,9 @@
     </div>
 
     <!-- =====================================================================
-         FOOTER KHUSUS MOBILE (TERSEMBUNYI DI DESKTOP KARENA ADA DI SIDEBAR)
+         FOOTER KHUSUS MOBILE & TABLET (DI DESKTOP ADA DI BAWAH SIDEBAR KIRI)
     ===================================================================== -->
-    <footer id="mobileFooter" class="md:hidden mt-10 pt-5 border-t border-slate-200/70 dark:border-white/[0.08] text-center">
+    <footer id="mobileFooter" class="lg:hidden mt-10 pt-5 border-t border-slate-200/70 dark:border-white/[0.08] text-center">
       <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">
         &copy; 2026 Muh Fauzan • NiftyGlitch
       </p>
@@ -1101,10 +1070,10 @@
   <!-- =======================================================================
        NOTIFIKASI TOAST (PENGGANTI ALERT)
   ======================================================================= -->
-  <div id="toastNotification" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] opacity-0 translate-y-3 transition-all duration-300">
-    <div class="px-4 py-2.5 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-bold shadow-xl border border-white/10 dark:border-slate-200 flex items-center gap-2 whitespace-nowrap">
-      <span class="w-2 h-2 rounded-full bg-emerald-400 dark:bg-emerald-500"></span>
-      <span id="toastMessage">Berhasil disalin!</span>
+  <div id="toastNotification" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] opacity-0 translate-y-3 transition-all duration-300 max-w-[90vw]">
+    <div class="px-4 py-2.5 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-bold shadow-xl border border-white/10 dark:border-slate-200 flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 dark:bg-emerald-500 shrink-0"></span>
+      <span id="toastMessage" class="truncate">Berhasil disalin!</span>
     </div>
   </div>
 
@@ -1172,10 +1141,11 @@
           warnaBg: "bg-blue-500/10 hover:bg-blue-500/20 text-blue-600 dark:text-blue-400 border-blue-500/20"
         },
         {
-          label: "Email Konten",
-          sub: "shiroyuuki127",
+          label: "Email Konten & Endorse",
+          sub: "shiroyuuki127@gmail.com",
           ikon: "email",
           url: "mailto:shiroyuuki127@gmail.com",
+          fullWidth: true,
           warnaBg: "bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-700 dark:text-cyan-300 border-cyan-500/20"
         }
       ]
@@ -1268,7 +1238,7 @@
         tags: ["TypeScript", "React", "AI API", "Tailwind"],
         url: "https://github.com/Zerfoz/",
         gradientClass: "bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-500",
-        svgArt: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><circle cx="32" cy="32" r="20" stroke-dasharray="6 4"/><path d="M24 26l-6 6 6 6M40 26l6 6-6 6M35 20l-6 24" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+        svgArt: `<svg class="w-14 h-14 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><circle cx="32" cy="32" r="20" stroke-dasharray="6 4"/><path d="M24 26l-6 6 6 6M40 26l6 6-6 6M35 20l-6 24" stroke-linecap="round" stroke-linejoin="round"/></svg>`
       },
       {
         id: 2,
@@ -1279,7 +1249,7 @@
         tags: ["Blender 3D", "Motion", "Shader", "Compositing"],
         url: "https://youtube.com/@niftyglitch?si=1wcmWKaRiEzig8ed",
         gradientClass: "bg-gradient-to-br from-fuchsia-600 via-purple-600 to-indigo-700",
-        svgArt: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><polygon points="32,8 54,20 54,44 32,56 10,44 10,20"/><path d="M32 8v48M10 20l22 12 22-12"/></svg>`
+        svgArt: `<svg class="w-14 h-14 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><polygon points="32,8 54,20 54,44 32,56 10,44 10,20"/><path d="M32 8v48M10 20l22 12 22-12"/></svg>`
       },
       {
         id: 3,
@@ -1290,7 +1260,7 @@
         tags: ["HTML5", "Tailwind CSS", "JavaScript", "Parallax"],
         url: "https://github.com/Zerfoz/",
         gradientClass: "bg-gradient-to-br from-emerald-500 via-teal-600 to-cyan-600",
-        svgArt: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><rect x="10" y="14" width="44" height="36" rx="6"/><path d="M10 24h44M20 34h12M20 42h24" stroke-linecap="round"/></svg>`
+        svgArt: `<svg class="w-14 h-14 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><rect x="10" y="14" width="44" height="36" rx="6"/><path d="M10 24h44M20 34h12M20 42h24" stroke-linecap="round"/></svg>`
       },
       {
         id: 4,
@@ -1301,7 +1271,7 @@
         tags: ["3D Modeling", "Lighting", "Cycles", "Visual Story"],
         url: "https://www.instagram.com/mikirapaa?bqrl=MWJtMzdnMmlsMTkxeg==",
         gradientClass: "bg-gradient-to-br from-amber-500 via-orange-600 to-rose-600",
-        svgArt: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><path d="M12 46L32 14l20 32H12z" stroke-linejoin="round"/><circle cx="32" cy="36" r="5"/></svg>`
+        svgArt: `<svg class="w-14 h-14 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><path d="M12 46L32 14l20 32H12z" stroke-linejoin="round"/><circle cx="32" cy="36" r="5"/></svg>`
       },
       {
         id: 5,
@@ -1312,7 +1282,7 @@
         tags: ["Branding", "UI Design", "Thumbnail", "Social Media"],
         url: "https://www.tiktok.com/@mikirapaa",
         gradientClass: "bg-gradient-to-br from-pink-500 via-rose-500 to-violet-600",
-        svgArt: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><rect x="14" y="14" width="16" height="16" rx="4"/><rect x="34" y="14" width="16" height="16" rx="8"/><rect x="14" y="34" width="36" height="16" rx="4"/></svg>`
+        svgArt: `<svg class="w-14 h-14 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><rect x="14" y="14" width="16" height="16" rx="4"/><rect x="34" y="14" width="16" height="16" rx="8"/><rect x="14" y="34" width="36" height="16" rx="4"/></svg>`
       },
       {
         id: 6,
@@ -1323,7 +1293,7 @@
         tags: ["UI/UX", "Figma", "Dashboard", "Analytics"],
         url: "https://github.com/Zerfoz/",
         gradientClass: "bg-gradient-to-br from-sky-500 via-indigo-600 to-slate-800",
-        svgArt: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><path d="M14 48V28M26 48V20M38 48V32M50 48V16" stroke-linecap="round" stroke-width="4"/></svg>`
+        svgArt: `<svg class="w-14 h-14 text-white/90" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2.5"><path d="M14 48V28M26 48V20M38 48V32M50 48V16" stroke-linecap="round" stroke-width="4"/></svg>`
       }
     ];
 
@@ -1593,7 +1563,7 @@
             ${item.url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener noreferrer"'}
             title="${item.nama}"
             aria-label="${item.nama}"
-            class="comic-btn w-9 h-9 rounded-2xl bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-cyan-400 hover:-translate-y-0.5 flex items-center justify-center shadow-sm transition-all"
+            class="comic-btn w-9 h-9 rounded-2xl bg-slate-100/90 dark:bg-white/[0.06] border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-cyan-400 hover:-translate-y-0.5 flex items-center justify-center shadow-sm transition-all"
           >
             ${getSocialIconSvg(item.ikon, "w-4 h-4")}
           </a>
@@ -1614,15 +1584,20 @@
           <a
             href="${s.url}"
             ${s.url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener noreferrer"'}
-            class="comic-btn flex items-center gap-2.5 p-2.5 rounded-2xl border ${s.warnaBg} transition-all active:scale-95"
+            class="comic-btn ${s.fullWidth ? "col-span-2" : ""} flex items-center justify-between gap-2.5 px-3 py-2.5 rounded-2xl border ${s.warnaBg} transition-all active:scale-95"
           >
-            <div class="shrink-0">
-              ${getSocialIconSvg(s.ikon, "w-4 h-4")}
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="shrink-0">
+                ${getSocialIconSvg(s.ikon, "w-4 h-4")}
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-extrabold leading-tight truncate">${s.label}</p>
+                <p class="text-[10px] opacity-80 truncate">${s.sub}</p>
+              </div>
             </div>
-            <div class="min-w-0">
-              <p class="text-xs font-extrabold leading-tight truncate">${s.label}</p>
-              <p class="text-[10px] opacity-80 truncate">${s.sub}</p>
-            </div>
+            <svg class="w-3.5 h-3.5 opacity-60 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
           </a>
         `
         )
@@ -1639,11 +1614,11 @@
             ${link.url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener noreferrer"'}
             class="flex-1 min-w-0 flex items-center gap-3 p-1"
           >
-            <div class="w-11 h-11 rounded-2xl ${link.warnaIkon} flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
-              ${getSocialIconSvg(link.ikon, "w-5 h-5")}
+            <div class="w-10 h-10 rounded-2xl ${link.warnaIkon} flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+              ${getSocialIconSvg(link.ikon, "w-4 h-4")}
             </div>
             <div class="min-w-0 flex-1">
-              <p class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">${link.judul}</p>
+              <p class="text-xs sm:text-[13px] font-bold text-slate-900 dark:text-white truncate">${link.judul}</p>
               <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${link.sub}</p>
             </div>
           </a>
@@ -1762,7 +1737,7 @@
               class="comic-btn shrink-0 px-3.5 py-1.5 rounded-2xl text-xs font-bold transition-all ${
                 isActive
                   ? "bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-sm"
-                  : "bg-white/80 dark:bg-slate-900/75 text-slate-600 dark:text-slate-300 border border-slate-200/80 dark:border-white/10 hover:bg-white dark:hover:bg-slate-800"
+                  : "bg-white/85 dark:bg-slate-900/80 text-slate-600 dark:text-slate-300 border border-slate-200/80 dark:border-white/10 hover:bg-white dark:hover:bg-slate-800"
               }"
             >
               ${cat}
@@ -1793,26 +1768,26 @@
           <button
             type="button"
             onclick="openPortfolioModal(${item.id})"
-            class="comic-card interactive-card group text-left rounded-3xl overflow-hidden bg-white/90 dark:bg-slate-900/80 border border-slate-200/80 dark:border-white/10 shadow-sm hover:-translate-y-1 transition-all flex flex-col"
+            class="comic-card h-full group text-left rounded-3xl overflow-hidden bg-white/90 dark:bg-slate-900/85 border border-slate-200/80 dark:border-white/10 shadow-sm hover:-translate-y-1 transition-all flex flex-col"
           >
-            <div class="relative h-28 md:h-36 w-full ${item.gradientClass} flex items-center justify-center overflow-hidden">
+            <div class="relative h-28 sm:h-32 w-full ${item.gradientClass} flex items-center justify-center overflow-hidden shrink-0">
               <div class="group-hover:scale-110 transition-transform duration-300">
                 ${item.svgArt}
               </div>
-              <span class="absolute top-2 left-2 px-2 py-0.5 rounded-lg text-[10px] font-bold bg-slate-950/55 text-white backdrop-blur-md">
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded-lg text-[10px] font-bold bg-slate-950/60 text-white backdrop-blur-md">
                 ${item.kategori}
               </span>
             </div>
-            <div class="p-3 flex-1 flex flex-col justify-between">
+            <div class="p-3.5 flex-1 flex flex-col justify-between w-full">
               <div>
-                <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug line-clamp-2">
+                <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 dark:text-white leading-snug line-clamp-2">
                   ${item.judul}
                 </h3>
-                <p class="mt-1 text-[11px] text-slate-500 dark:text-slate-400 line-clamp-2">
+                <p class="mt-1 text-[11px] text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
                   ${item.deskripsi}
                 </p>
               </div>
-              <div class="mt-2.5 flex items-center justify-between text-[10px] font-bold text-indigo-600 dark:text-cyan-400">
+              <div class="mt-3 pt-2 border-t border-slate-100 dark:border-white/[0.06] flex items-center justify-between text-[10px] font-bold text-indigo-600 dark:text-cyan-400">
                 <span>${item.tahun}</span>
                 <span>Detail &rarr;</span>
               </div>
@@ -1853,7 +1828,7 @@
     }
 
     // =========================================================================
-    // 5. REKOMENDASI / AFILIASI: PENCARIAN NOMOR, FILTER & PLATFORM CTA
+    // 5. REKOMENDASI / AFILIASI: PENCARIAN NOMOR, FILTER & KARTU ANTI-TUMPANG TINDIH
     // =========================================================================
     function renderAffiliateFilters() {
       const categories = ["Semua", ...new Set(DAFTAR_AFILIASI.map((a) => a.kategori))];
@@ -1869,7 +1844,7 @@
               class="comic-btn shrink-0 px-3.5 py-1.5 rounded-2xl text-xs font-bold transition-all ${
                 isActive
                   ? "bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-sm"
-                  : "bg-white/80 dark:bg-slate-900/75 text-slate-600 dark:text-slate-300 border border-slate-200/80 dark:border-white/10 hover:bg-white dark:hover:bg-slate-800"
+                  : "bg-white/85 dark:bg-slate-900/80 text-slate-600 dark:text-slate-300 border border-slate-200/80 dark:border-white/10 hover:bg-white dark:hover:bg-slate-800"
               }"
             >
               ${cat}
@@ -1958,21 +1933,22 @@
           const pStyle = getPlatformStyle(item.platform);
           const fallbackUrl = `https://placehold.co/240x240/1e293b/38bdf8?text=%23${item.nomor}`;
           return `
-            <div class="comic-card h-full rounded-3xl p-3 bg-white/90 dark:bg-slate-900/80 border border-slate-200/80 dark:border-white/10 shadow-sm flex gap-3 items-center">
-              <div class="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 bg-slate-200 dark:bg-slate-800">
-                <img
-                  src="${item.gambar}"
-                  alt="${item.nama}"
-                  loading="lazy"
-                  class="w-full h-full object-cover"
-                  onerror="this.src='${fallbackUrl}'"
-                />
-                <span class="absolute top-1 left-1 px-1.5 py-0.5 rounded-lg text-[10px] font-extrabold bg-slate-950/80 text-white">
-                  #${item.nomor}
-                </span>
-              </div>
-              <div class="min-w-0 flex-1 flex flex-col justify-between">
-                <div>
+            <div class="comic-card h-full rounded-3xl p-3.5 bg-white/90 dark:bg-slate-900/85 border border-slate-200/80 dark:border-white/10 shadow-sm flex flex-col justify-between gap-3">
+              <!-- Bagian Atas: Foto + Detail Produk -->
+              <div class="flex gap-3 items-start">
+                <div class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shrink-0 bg-slate-200 dark:bg-slate-800">
+                  <img
+                    src="${item.gambar}"
+                    alt="${item.nama}"
+                    loading="lazy"
+                    class="w-full h-full object-cover"
+                    onerror="this.src='${fallbackUrl}'"
+                  />
+                  <span class="absolute top-1 left-1 px-1.5 py-0.5 rounded-lg text-[10px] font-extrabold bg-slate-950/80 text-white">
+                    #${item.nomor}
+                  </span>
+                </div>
+                <div class="min-w-0 flex-1">
                   <div class="flex items-center gap-1.5 flex-wrap">
                     <span class="text-[10px] font-bold text-indigo-600 dark:text-cyan-400">${item.kategori}</span>
                     ${
@@ -1981,27 +1957,32 @@
                         : ""
                     }
                   </div>
-                  <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug line-clamp-2 mt-0.5">
+                  <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 dark:text-white leading-snug line-clamp-2 mt-0.5">
                     ${item.nama}
                   </h3>
-                  <p class="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-2 mt-0.5">
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-2 mt-1 leading-relaxed">
                     ${item.catatan}
                   </p>
                 </div>
-                <div class="mt-2 flex items-center justify-between gap-2">
-                  <span class="text-xs font-extrabold text-slate-900 dark:text-white">${item.harga}</span>
-                  <a
-                    href="${item.url}"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="comic-btn inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-[11px] font-bold shadow-sm active:scale-95 transition-all ${pStyle.btnClass}"
-                  >
-                    <span>${pStyle.ctaText}</span>
-                    <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                    </svg>
-                  </a>
+              </div>
+
+              <!-- Bagian Bawah Full-Width: Harga + Tombol CTA (Tidak Pernah Sempit/Menumpuk) -->
+              <div class="pt-2.5 border-t border-slate-100 dark:border-white/[0.07] flex items-center justify-between gap-2">
+                <div class="min-w-0">
+                  <p class="text-[10px] text-slate-400 dark:text-slate-500 font-medium leading-none">Kisaran Harga</p>
+                  <p class="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white mt-0.5 truncate">${item.harga}</p>
                 </div>
+                <a
+                  href="${item.url}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="comic-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-[11px] font-bold shadow-sm active:scale-95 transition-all whitespace-nowrap ${pStyle.btnClass}"
+                >
+                  <span>${pStyle.ctaText}</span>
+                  <svg class="w-3 h-3 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
               </div>
             </div>
           `;
@@ -2032,7 +2013,6 @@
       updateMusicTrackUI();
       renderMusicPlaylist();
 
-      // Muat YouTube IFrame API secara asinkron
       if (!window.YT) {
         const tag = document.createElement("script");
         tag.src = "https://www.youtube.com/iframe_api";
@@ -2176,12 +2156,12 @@
       const wrapper = document.getElementById("ytVideoWrapper");
       const label = document.getElementById("musicVideoBtnLabel");
       if (isVideoVisible) {
-        wrapper.classList.remove("h-0", "mt-0");
-        wrapper.classList.add("h-48", "mt-3");
+        wrapper.classList.remove("max-h-0", "opacity-0", "mt-0");
+        wrapper.classList.add("max-h-72", "opacity-100", "mt-3");
         label.textContent = "Tutup Video";
       } else {
-        wrapper.classList.add("h-0", "mt-0");
-        wrapper.classList.remove("h-48", "mt-3");
+        wrapper.classList.add("max-h-0", "opacity-0", "mt-0");
+        wrapper.classList.remove("max-h-72", "opacity-100", "mt-3");
         label.textContent = "Video";
       }
     }
@@ -2222,7 +2202,7 @@
             }"
           >
             <div class="flex items-center gap-2.5 min-w-0">
-              <span class="text-[10px] font-extrabold w-4 text-center opacity-70">${idx + 1}</span>
+              <span class="text-[10px] font-extrabold w-4 text-center opacity-70 shrink-0">${idx + 1}</span>
               <div class="min-w-0">
                 <p class="text-xs font-bold truncate">${track.judul}</p>
                 <p class="text-[10px] opacity-75 truncate">${track.artis}</p>
@@ -2348,8 +2328,8 @@
         (e) => {
           const nx = (e.clientX / window.innerWidth - 0.5) * 2;
           const ny = (e.clientY / window.innerHeight - 0.5) * 2;
-          targetX = nx * 24;
-          targetY = ny * 24;
+          targetX = nx * 20;
+          targetY = ny * 20;
         },
         { passive: true }
       );
@@ -2357,7 +2337,7 @@
       window.addEventListener(
         "scroll",
         () => {
-          scrollOffset = window.scrollY * 0.08;
+          scrollOffset = window.scrollY * 0.06;
         },
         { passive: true }
       );
@@ -2367,28 +2347,28 @@
         "deviceorientation",
         (e) => {
           if (e.gamma === null || e.beta === null) return;
-          targetX = Math.max(-28, Math.min(28, e.gamma * 0.8));
-          targetY = Math.max(-28, Math.min(28, (e.beta - 45) * 0.6));
+          targetX = Math.max(-24, Math.min(24, e.gamma * 0.7));
+          targetY = Math.max(-24, Math.min(24, (e.beta - 45) * 0.5));
         },
         { passive: true }
       );
 
-      // 3D Micro-Tilt pada kartu sorotan & avatar
+      // 3D Micro-Tilt halus pada avatar & kartu sorotan
       function attachTilt(el, maxDeg) {
         if (!el) return;
         el.addEventListener("mousemove", (e) => {
           const rect = el.getBoundingClientRect();
           const px = (e.clientX - rect.left) / rect.width - 0.5;
           const py = (e.clientY - rect.top) / rect.height - 0.5;
-          el.style.transform = `perspective(700px) rotateX(${(-py * maxDeg).toFixed(2)}deg) rotateY(${(px * maxDeg).toFixed(2)}deg)`;
+          el.style.transform = `perspective(750px) rotateX(${(-py * maxDeg).toFixed(2)}deg) rotateY(${(px * maxDeg).toFixed(2)}deg)`;
         });
         el.addEventListener("mouseleave", () => {
-          el.style.transform = "perspective(700px) rotateX(0deg) rotateY(0deg)";
+          el.style.transform = "perspective(750px) rotateX(0deg) rotateY(0deg)";
         });
       }
 
-      attachTilt(avatarTilt, 14);
-      attachTilt(spotlightTilt, 5);
+      attachTilt(avatarTilt, 12);
+      attachTilt(spotlightTilt, 3.5);
 
       function animateParallax() {
         currentX += (targetX - currentX) * 0.08;
@@ -2460,7 +2440,6 @@
         isPressed = true;
         updatePose();
 
-        // Tampilkan percikan kata komik saat klik di Mode Komik
         if (document.documentElement.classList.contains("comic-theme")) {
           const spark = document.createElement("span");
           spark.className = "comic-click-spark";
@@ -2498,9 +2477,9 @@
           const dy = mouseY - handY;
           handX += dx * 0.22;
           handY += dy * 0.22;
-          const tilt = Math.max(-18, Math.min(18, dx * 0.45));
-          const scale = isPressed ? 0.9 : isHoverInteractive ? 1.06 : 1;
-          hand.style.transform = `translate3d(${(handX + 12).toFixed(1)}px, ${(handY + 12).toFixed(1)}px, 0) rotate(${tilt.toFixed(1)}deg) scale(${scale})`;
+          const tilt = Math.max(-16, Math.min(16, dx * 0.4));
+          const scale = isPressed ? 0.9 : isHoverInteractive ? 1.05 : 1;
+          hand.style.transform = `translate3d(${(handX + 14).toFixed(1)}px, ${(handY + 14).toFixed(1)}px, 0) rotate(${tilt.toFixed(1)}deg) scale(${scale})`;
         }
         requestAnimationFrame(animateHand);
       }
