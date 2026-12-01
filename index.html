@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NiftyGlitch — Link, Portofolio &amp; Rekomendasi</title>
-  <meta name="description" content="Software Engineer, 3D Creator, AI Explorer & kreator di balik NiftyGlitch. Tautan media sosial, portofolio karya, dan katalog rekomendasi gear.">
+  <title>Muh Fauzan (@zaelthyr) • NiftyGlitch — Link, Portofolio &amp; Rekomendasi</title>
+  <meta name="description" content="Muh Fauzan — Software Engineer, 3D Creator, AI Explorer & kreator di balik NiftyGlitch. Tautan media sosial, portofolio karya, dan katalog rekomendasi gear.">
 
   <!-- Google Fonts: Plus Jakarta Sans (Modern), Space Grotesk & Bangers (Komik) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +51,7 @@
           }
         }
       }
-    }
+    };
   </script>
 
   <!-- Custom CSS untuk Mode Komik (Terang & Gelap), Parallax, & Custom Hand Cursor -->
@@ -134,8 +134,7 @@
     }
 
     /* =========================================================================
-       3. TEMA KOMIK POP-ART (LIGHT: Kertas Kuning-Krem / Cyan / Magenta)
-          & KOMIK NOIR / SPIDER-VERSE (DARK: Tinta Gelap + Neon Kuning / Cyan / Magenta)
+       3. TEMA KOMIK POP-ART (LIGHT) & KOMIK NOIR / SPIDER-VERSE (DARK)
        ========================================================================= */
     html.comic-theme body {
       font-family: 'Space Grotesk', sans-serif !important;
@@ -166,7 +165,7 @@
       letter-spacing: 0.06em !important;
     }
 
-    /* Gaya Panel / Kartu Komik: Border 3px solid + Hard Offset Shadow 5px 5px 0 */
+    /* Gaya Panel / Kartu Komik */
     html.comic-theme .comic-card {
       background: #ffffff !important;
       border: 3px solid #111827 !important;
@@ -289,7 +288,7 @@
       color: #ffffff !important;
     }
 
-    /* Stiker Efek Suara Komik (ZAP!, POW!, GLITCH!) */
+    /* Stiker Efek Suara Komik */
     .comic-sticker {
       font-family: 'Bangers', cursive;
       letter-spacing: 0.08em;
@@ -318,13 +317,11 @@
   <div id="parallax-scene" aria-hidden="true">
     <!-- LAYER 1 (Depth 0.18 — Paling Jauh) -->
     <div class="parallax-layer" data-depth="0.18">
-      <!-- Tema Modern: Orb Gradien & Grid Futuristik -->
       <div class="modern-only w-full h-full relative">
         <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-[420px] h-[420px] rounded-full bg-indigo-500/20 dark:bg-indigo-600/25 blur-[110px]"></div>
         <div class="absolute inset-0 opacity-[0.06] dark:opacity-[0.09]" style="background-image: linear-gradient(to right, #6366f1 1px, transparent 1px), linear-gradient(to bottom, #6366f1 1px, transparent 1px); background-size: 48px 48px;"></div>
       </div>
 
-      <!-- Tema Komik: Lingkaran Halftone & Garis Kecepatan -->
       <div class="comic-only w-full h-full relative">
         <div class="absolute top-12 -left-12 w-48 h-48 rounded-full border-4 border-slate-900/20 dark:border-yellow-400/25 bg-cyan-400/20 dark:bg-cyan-400/10"></div>
         <div class="absolute bottom-20 -right-12 w-56 h-56 rounded-full border-4 border-slate-900/20 dark:border-pink-500/30 bg-yellow-400/25 dark:bg-pink-500/10"></div>
@@ -333,19 +330,15 @@
 
     <!-- LAYER 2 (Depth 0.38 — Menengah) -->
     <div class="parallax-layer" data-depth="0.38">
-      <!-- Tema Modern: Orb Cyan & Fuchsia -->
       <div class="modern-only w-full h-full relative">
         <div class="absolute top-1/3 -right-20 w-[300px] h-[300px] rounded-full bg-cyan-400/20 dark:bg-cyan-500/20 blur-[95px]"></div>
         <div class="absolute bottom-10 -left-20 w-[320px] h-[320px] rounded-full bg-fuchsia-500/20 dark:bg-violet-600/20 blur-[105px]"></div>
       </div>
 
-      <!-- Tema Komik: Bintang Komik & Petir -->
       <div class="comic-only w-full h-full relative">
-        <!-- Bintang Komik Kiri Atas -->
         <svg class="absolute top-24 left-6 sm:left-16 w-16 h-16 text-yellow-400 dark:text-yellow-300 drop-shadow-[4px_4px_0px_#111827] dark:drop-shadow-[4px_4px_0px_#ec4899] -rotate-12" viewBox="0 0 100 100" fill="currentColor" stroke="#111827" stroke-width="5">
           <polygon points="50,5 62,35 95,35 68,55 78,88 50,68 22,88 32,55 5,35 38,35"/>
         </svg>
-        <!-- Petir Kanan Tengah -->
         <svg class="absolute top-1/2 right-4 sm:right-16 w-14 h-20 text-cyan-400 dark:text-cyan-300 drop-shadow-[4px_4px_0px_#111827] dark:drop-shadow-[4px_4px_0px_#facc15] rotate-12" viewBox="0 0 64 96" fill="currentColor" stroke="#111827" stroke-width="5">
           <polygon points="36,4 6,54 30,54 22,92 58,40 34,40"/>
         </svg>
@@ -354,13 +347,11 @@
 
     <!-- LAYER 3 (Depth 0.65 — Paling Dekat) -->
     <div class="parallax-layer" data-depth="0.65">
-      <!-- Tema Modern: Aksen Geometris Melayang -->
       <div class="modern-only w-full h-full relative">
         <div class="absolute top-28 right-8 sm:right-24 w-16 h-16 rounded-2xl border border-cyan-400/30 rotate-12"></div>
         <div class="absolute bottom-36 left-8 sm:left-24 w-12 h-12 rounded-full border border-fuchsia-400/30"></div>
       </div>
 
-      <!-- Tema Komik: Aksen Zig-zag & Plus Pop-Art -->
       <div class="comic-only w-full h-full relative">
         <svg class="absolute bottom-32 left-6 sm:left-20 w-12 h-12 text-pink-500 dark:text-pink-400 drop-shadow-[3px_3px_0px_#111827] rotate-12" viewBox="0 0 60 60" fill="currentColor" stroke="#111827" stroke-width="4">
           <path d="M22 6h16v16h16v16H38v16H22V38H6V22h16V6z"/>
@@ -374,14 +365,14 @@
        2. CUSTOM HAND CURSOR (DESKTOP — 3 POSE SVG)
        ========================================================= -->
   <div id="cursor-hand" data-pose="open" aria-hidden="true">
-    <!-- POSE 1: Tangan Terbuka (Area Biasa) -->
+    <!-- POSE 1: Tangan Terbuka -->
     <svg class="hand-pose pose-open w-10 h-10 -translate-x-[10px] -translate-y-[6px]" viewBox="0 0 64 64" fill="none">
       <path d="M24 26V13a3.5 3.5 0 0 1 7 0v11m0-13a3.5 3.5 0 0 1 7 0v13m0-10a3.5 3.5 0 0 1 7 0v14m0-8a3.5 3.5 0 0 1 7 0v16c0 10-7 17-17 17h-3c-8.5 0-14-5.5-17.5-12.5l-4.2-8.2a3.6 3.6 0 0 1 6.2-3.6L24 34V26Z" fill="#FFFFFF" stroke="#111827" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M26 42h14" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
       <path d="M29 47h8" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
     </svg>
 
-    <!-- POSE 2: Jari Telunjuk Menunjuk (Hover Elemen Interaktif — Ujung Jari tepat di 0,0) -->
+    <!-- POSE 2: Jari Telunjuk Menunjuk -->
     <svg class="hand-pose pose-pointer w-10 h-10 -translate-x-[15px] -translate-y-[3px]" viewBox="0 0 64 64" fill="none">
       <path d="M24 27V10a3.8 3.8 0 0 1 7.6 0v15.5m0-3.5a3.6 3.6 0 0 1 7.2 0v5m0-3a3.6 3.6 0 0 1 7.2 0v6m0-3a3.5 3.5 0 0 1 7 0v10c0 10-7.2 17-17 17h-3.5c-8.2 0-13.5-5.2-17-12l-4-7.8a3.6 3.6 0 0 1 6.1-3.7L24 34V27Z" fill="#FFFFFF" stroke="#111827" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M26 43h14" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
@@ -402,7 +393,6 @@
 
     <!-- Navigasi Atas: Bagikan (Kiri) + Switch Tema Komik/Modern & Mode Gelap/Terang (Kanan) -->
     <header class="flex items-center justify-between gap-2 mb-5">
-      <!-- Tombol Bagikan -->
       <button
         id="shareBtn"
         type="button"
@@ -415,38 +405,33 @@
         <span>Bagikan</span>
       </button>
 
-      <!-- DUA Tombol Kanan Berdampingan: (a) Tema Komik/Modern & (b) Mode Gelap/Terang -->
       <div class="flex items-center gap-2">
-        <!-- (a) Tombol Ganti Tema Desain: Modern <-> Komik -->
+        <!-- Switch Tema Desain: Modern <-> Komik -->
         <button
           id="designThemeBtn"
           type="button"
           aria-label="Ubah tema desain antara Modern dan Komik"
           class="comic-btn inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-950 hover:brightness-105 border border-amber-500/40 shadow-sm transition-all duration-200 active:scale-95"
         >
-          <!-- Ikon Buku Komik (tampil saat di tema Modern -> klik untuk masuk Komik) -->
           <svg id="iconToComic" class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
           </svg>
-          <!-- Ikon Kilau Modern (tampil saat di tema Komik -> klik untuk kembali ke Modern) -->
           <svg id="iconToModern" class="w-4 h-4 shrink-0 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
           </svg>
           <span id="designThemeLabel">Komik</span>
         </button>
 
-        <!-- (b) Tombol Mode Gelap / Terang -->
+        <!-- Mode Gelap / Terang -->
         <button
           id="themeToggleBtn"
           type="button"
           aria-label="Ganti mode gelap atau terang"
           class="comic-btn p-2.5 rounded-full bg-white/85 dark:bg-white/[0.07] hover:bg-white dark:hover:bg-white/[0.14] border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-sm transition-all duration-200 active:scale-95"
         >
-          <!-- Matahari (Dark Mode aktif) -->
           <svg class="w-4 h-4 text-amber-400 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
           </svg>
-          <!-- Bulan (Light Mode aktif) -->
           <svg class="w-4 h-4 text-indigo-600 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
           </svg>
@@ -458,28 +443,23 @@
          HEADER PROFIL
          ========================================================= -->
     <section id="profileSection" class="flex flex-col items-center text-center mb-6">
-      <!-- Avatar dengan Micro-Parallax 3D Tilt + Stiker Komik "ZAP!" -->
       <div id="avatarTiltBox" class="tilt-card relative mb-3.5 group">
-        <!-- Stiker Komik ZAP! (Hanya muncul di Mode Komik) -->
         <span class="comic-only comic-sticker absolute -top-2 -left-6 z-20 px-2 py-0.5 rounded-md bg-yellow-300 text-slate-950 text-xs -rotate-12 select-none">
           ZAP!
         </span>
 
         <div class="relative w-[104px] h-[104px] rounded-full flex items-center justify-center">
-          <!-- Cincin Gradien Berputar -->
           <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-cyan-400 via-indigo-500 to-fuchsia-500 animate-ring-spin shadow-lg shadow-indigo-500/25"></div>
-          <!-- Wadah Foto Avatar -->
           <div class="relative w-[96px] h-[96px] rounded-full overflow-hidden bg-slate-200 dark:bg-slate-900 border-[3px] border-slate-50 dark:border-[#080910]">
             <img
               id="profileAvatar"
               src=""
-              alt="Foto Profil"
+              alt="Foto Profil Muh Fauzan"
               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
           </div>
         </div>
 
-        <!-- Badge Verified -->
         <div class="absolute bottom-1 right-1 w-6 h-6 rounded-full bg-gradient-to-tr from-indigo-500 to-cyan-400 text-white flex items-center justify-center ring-2 ring-slate-50 dark:ring-[#080910] shadow-md" title="Akun Resmi">
           <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
             <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
@@ -487,18 +467,16 @@
         </div>
       </div>
 
-      <!-- Nama, Username & Headline -->
       <h1 id="profileName" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-        Nama Kamu
+        Muh Fauzan
       </h1>
       <p id="profileUsername" class="text-sm font-bold text-indigo-600 dark:text-cyan-400 mt-0.5">
-        @namakamu
+        @zaelthyr • @Zerfoz
       </p>
       <p id="profileHeadline" class="text-xs font-bold tracking-wide text-slate-700 dark:text-slate-200 mt-1.5">
         Software Engineer • 3D Creator • AI Explorer
       </p>
 
-      <!-- Badge Status Hijau Berkedip -->
       <div class="mt-2.5 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-700 dark:text-emerald-300 text-xs font-bold">
         <span class="relative flex h-2 w-2">
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
@@ -507,13 +485,12 @@
         <span id="profileStatus">Open for Collab &amp; Projects</span>
       </div>
 
-      <!-- Bio Singkat -->
       <p id="profileBio" class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300 max-w-sm">
-        Lulusan Teknik Informatika yang memadukan kode, visual 3D, dan eksplorasi ide bersama AI. Kreator di balik NiftyGlitch — cek karya &amp; gear favorit di bawah.
+        Lulusan Teknik Informatika yang memadukan kode, visual 3D, dan AI untuk menghidupkan ide. Kreator di balik NiftyGlitch.
       </p>
 
-      <!-- Baris 5 Ikon Cepat Media Sosial -->
-      <div id="quickSocialRow" class="mt-4 flex items-center justify-center gap-2.5 flex-wrap">
+      <!-- Baris 6 Ikon Cepat Media Sosial -->
+      <div id="quickSocialRow" class="mt-4 flex items-center justify-center gap-2 flex-wrap">
         <!-- Dirender oleh JavaScript -->
       </div>
     </section>
@@ -523,7 +500,6 @@
          ========================================================= -->
     <nav aria-label="Navigasi Utama" class="sticky top-3 z-30 mb-6">
       <div class="comic-tab-bar p-1.5 rounded-2xl bg-white/85 dark:bg-[#121422]/85 border border-slate-200/90 dark:border-white/10 backdrop-blur-xl shadow-glass-light dark:shadow-glass-dark grid grid-cols-3 gap-1">
-        <!-- Tab 1: Link -->
         <button
           id="tabBtn-link"
           type="button"
@@ -539,7 +515,6 @@
           <span>Link</span>
         </button>
 
-        <!-- Tab 2: Portofolio -->
         <button
           id="tabBtn-portofolio"
           type="button"
@@ -555,7 +530,6 @@
           <span>Portofolio</span>
         </button>
 
-        <!-- Tab 3: Rekomendasi -->
         <button
           id="tabBtn-rekomendasi"
           type="button"
@@ -595,7 +569,6 @@
 
       <!-- Kartu CTA Kolaborasi -->
       <div class="comic-card mt-6 relative overflow-hidden rounded-3xl p-5 bg-gradient-to-br from-indigo-600 via-violet-600 to-cyan-600 text-white shadow-xl shadow-indigo-500/20">
-        <!-- Stiker Komik POW! -->
         <span class="comic-only comic-sticker absolute top-3 right-3 px-2 py-0.5 rounded-md bg-pink-500 text-white text-xs rotate-6 select-none">
           POW!
         </span>
@@ -730,7 +703,7 @@
          ========================================================= -->
     <footer class="mt-auto text-center pt-4 pb-2 border-t border-slate-200/70 dark:border-white/[0.06]">
       <p id="footerText" class="text-xs text-slate-500 dark:text-slate-400">
-        © 2026 Nama Kamu. Dibuat dengan penuh kreativitas.
+        © 2026 Muh Fauzan • NiftyGlitch
       </p>
     </footer>
   </main>
@@ -833,7 +806,7 @@
      * Ubah isi di 5 blok data berikut sesuai identitas & kebutuhanmu:
      *   1. PROFIL_DATA       -> Nama, username, headline, bio, foto profil, CTA
      *   2. BRAND_KONTEN      -> Kartu Sorotan Khusus akun konten "NiftyGlitch"
-     *   3. DAFTAR_LINK       -> Profil profesional & kontak (GitHub, LinkedIn, dll.)
+     *   3. DAFTAR_LINK       -> Profil profesional & kontak (IG, GitHub, WA, Email)
      *   4. DAFTAR_PORTOFOLIO -> Daftar karya Software/Dev, Animasi 3D & Desain
      *   5. DAFTAR_AFILIASI   -> Katalog produk afiliasi (Shopee, Tokopedia, dll.)
      * =========================================================================
@@ -843,45 +816,70 @@
     // 1. DATA PROFIL
     // -------------------------------------------------------------------------
     const PROFIL_DATA = {
-      nama: "Nama Kamu",
-      username: "@namakamu",
+      nama: "Muh Fauzan",
+      username: "@zaelthyr • @Zerfoz",
       headline: "Software Engineer • 3D Creator • AI Explorer",
       status: "Open for Collab & Projects",
-      bio: "Lulusan Teknik Informatika yang memadukan kode, visual 3D, dan eksplorasi ide bersama AI. Kreator di balik NiftyGlitch — cek karya & gear favorit di bawah.",
-      avatarUrl: "https://placehold.co/300x300/4f46e5/ffffff?text=NG",
-      ctaUrl: "https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20untuk%20berdiskusi%20soal%20proyek%20atau%20kolaborasi!",
+      bio: "Lulusan Teknik Informatika yang memadukan kode, visual 3D, dan AI untuk menghidupkan ide. Kreator di balik NiftyGlitch.",
+      // Simpan fotomu dengan nama "foto-profil.jpg" di folder/repository yang sama dengan index.html
+      avatarUrl: "foto-profil.jpg",
+      ctaUrl: "https://wa.me/6281355381865?text=Halo%20Muh%20Fauzan%2C%20saya%20melihat%20profil%20kamu%20dari%20website%20portofolio.",
       tahunCopyright: "2026"
     };
 
     // -------------------------------------------------------------------------
-    // 2. DATA BRAND KONTEN KHUSUS ("NiftyGlitch")
+    // 2. DATA KARTU SOROTAN KHUSUS: AKUN KONTEN "NIFTYGLITCH"
     // -------------------------------------------------------------------------
     const BRAND_KONTEN = {
       badge: "AKUN KONTEN",
       judul: "NiftyGlitch",
-      handle: "@niftyglitch",
-      deskripsi: "Konten visual 3D, cerita sains & teknologi, serta eksperimen kreatif bareng AI.",
+      handle: "@niftyglitch • @mikirapaa",
+      deskripsi: "Kanal konten eksplorasi ide bareng AI, animasi 3D visual, teknologi, dan fakta unik yang bikin mikir.",
       tautan: [
         {
           id: "youtube",
           nama: "YouTube",
-          url: "https://youtube.com/@niftyglitch",
-          btnClass: "bg-red-500/15 hover:bg-red-500/25 text-red-600 dark:text-red-400 border border-red-500/25",
+          url: "https://youtube.com/@niftyglitch?si=1wcmWKaRiEzig8ed",
+          isMailto: false,
+          fullWidth: false,
+          btnClass: "bg-red-600 hover:bg-red-700 text-white shadow-sm shadow-red-500/25",
           ikon: `<svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>`
         },
         {
           id: "tiktok",
-          nama: "TikTok",
-          url: "https://tiktok.com/@niftyglitch",
-          btnClass: "bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25",
+          nama: "TikTok (@mikirapaa)",
+          url: "https://www.tiktok.com/@mikirapaa",
+          isMailto: false,
+          fullWidth: false,
+          btnClass: "bg-neutral-900 hover:bg-black dark:bg-black dark:hover:bg-neutral-900 text-white border border-cyan-400/40 shadow-sm",
           ikon: `<svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>`
         },
         {
           id: "instagram",
-          nama: "Instagram",
-          url: "https://instagram.com/niftyglitch",
-          btnClass: "bg-fuchsia-500/15 hover:bg-fuchsia-500/25 text-fuchsia-700 dark:text-fuchsia-300 border border-fuchsia-500/25",
+          nama: "IG (@mikirapaa)",
+          url: "https://www.instagram.com/mikirapaa?bqrl=MWJtMzdnMmlsMTkxeg==",
+          isMailto: false,
+          fullWidth: false,
+          btnClass: "bg-gradient-to-r from-fuchsia-600 via-pink-600 to-amber-500 hover:brightness-110 text-white shadow-sm shadow-pink-500/20",
           ikon: `<svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>`
+        },
+        {
+          id: "facebook",
+          nama: "Facebook",
+          url: "https://www.facebook.com/share/1aBCZBR7df/",
+          isMailto: false,
+          fullWidth: false,
+          btnClass: "bg-blue-600 hover:bg-blue-700 text-white shadow-sm shadow-blue-500/25",
+          ikon: `<svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.597 1.323-1.326V1.326C24 .597 23.403 0 22.675 0z"/></svg>`
+        },
+        {
+          id: "email-konten",
+          nama: "Email Konten: shiroyuuki127@gmail.com",
+          url: "mailto:shiroyuuki127@gmail.com",
+          isMailto: true,
+          fullWidth: true,
+          btnClass: "bg-slate-900/90 hover:bg-slate-900 dark:bg-white/10 dark:hover:bg-white/15 text-white border border-slate-700/60 dark:border-white/15",
+          ikon: `<svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>`
         }
       ]
     };
@@ -891,44 +889,59 @@
     // -------------------------------------------------------------------------
     const DAFTAR_LINK = [
       {
+        id: "instagram-personal",
+        nama: "Instagram Pribadi (@zaelthyr)",
+        subjudul: "Keseharian, update personal & behind the scenes",
+        url: "https://www.instagram.com/zaelthyr?dmpr=MW9pMG1hbDZlaXByOQ==",
+        isMailto: false,
+        copyValue: "https://www.instagram.com/zaelthyr",
+        copyLabel: "Link Instagram @zaelthyr disalin!",
+        accentBg: "bg-gradient-to-tr from-amber-500/20 via-pink-500/20 to-fuchsia-500/20 text-pink-600 dark:text-pink-400",
+        ikon: `<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>`
+      },
+      {
         id: "github",
-        nama: "GitHub",
-        subjudul: "Kode, eksperimen software & proyek open-source",
-        url: "https://github.com/namakamu",
+        nama: "GitHub (github.com/Zerfoz)",
+        subjudul: "Proyek kode, eksperimen software & repositori",
+        url: "https://github.com/Zerfoz/",
+        isMailto: false,
+        copyValue: "https://github.com/Zerfoz/",
+        copyLabel: "Link GitHub disalin!",
         accentBg: "bg-slate-800/15 dark:bg-white/10 text-slate-800 dark:text-white",
         ikon: `<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>`
       },
       {
-        id: "linkedin",
-        nama: "LinkedIn",
-        subjudul: "Pengalaman Software Engineering & profil profesional",
-        url: "https://linkedin.com/in/namakamu",
-        accentBg: "bg-sky-500/15 text-sky-600 dark:text-sky-400",
-        ikon: `<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>`
-      },
-      {
-        id: "instagram",
-        nama: "Instagram Personal",
-        subjudul: "Keseharian, behind the scenes & update proyek",
-        url: "https://instagram.com/namakamu",
-        accentBg: "bg-fuchsia-500/15 text-fuchsia-600 dark:text-fuchsia-400",
-        ikon: `<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>`
-      },
-      {
         id: "whatsapp",
-        nama: "WhatsApp / Diskusi Proyek",
-        subjudul: "Kolaborasi, freelance dev & visual 3D",
-        url: "https://wa.me/6281234567890?text=Halo%2C%20saya%20menghubungi%20dari%20link%20bio%20Instagram.",
+        nama: "WhatsApp (0813-5538-1865)",
+        subjudul: "Diskusi proyek & kolaborasi",
+        url: "https://wa.me/6281355381865?text=Halo%20Muh%20Fauzan%2C%20saya%20melihat%20profil%20kamu%20dari%20website%20portofolio.",
+        isMailto: false,
+        copyValue: "081355381865",
+        copyLabel: "Nomor WhatsApp disalin!",
         accentBg: "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400",
         ikon: `<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2C6.502 2 2 6.484 2 12c0 1.766.462 3.49 1.34 5.008L2 22l5.126-1.341A9.96 9.96 0 0 0 12.031 22C17.558 22 22 17.516 22 12S17.558 2 12.031 2zm5.826 14.124c-.245.69-1.435 1.32-1.99 1.404-.507.076-1.167.108-1.883-.118-.435-.138-.996-.324-1.71-.632-3.01-1.298-4.974-4.336-5.124-4.536-.15-.2-1.224-1.628-1.224-3.106 0-1.477.774-2.203 1.049-2.503.275-.3.6-.375.8-.375.2 0 .4.002.575.01.184.009.431-.07.674.514.249.6.849 2.078.924 2.228.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.315.39-.45.524-.15.15-.306.312-.131.612.175.3.776 1.281 1.667 2.076 1.147 1.023 2.114 1.34 2.414 1.49.3.15.475.125.65-.075.175-.2.75-.875.95-1.175.2-.3.4-.25.675-.15.275.1 1.748.825 2.048.975.3.15.5.225.575.35.075.125.075.725-.17 1.415z"/></svg>`
       },
       {
-        id: "email",
-        nama: "Email Bisnis",
-        subjudul: "Kirim brief atau penawaran kerja sama resmi",
-        url: "mailto:halo@namakamu.com?subject=Kerja%20Sama%20Proyek",
+        id: "email-personal",
+        nama: "Email Personal",
+        subjudul: "muhfauzan127667@gmail.com — Kerja sama & Software Dev",
+        url: "mailto:muhfauzan127667@gmail.com",
+        isMailto: true,
+        copyValue: "muhfauzan127667@gmail.com",
+        copyLabel: "Email personal disalin!",
         accentBg: "bg-indigo-500/15 text-indigo-600 dark:text-indigo-400",
         ikon: `<svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>`
+      },
+      {
+        id: "email-bisnis",
+        nama: "Email Bisnis Konten",
+        subjudul: "shiroyuuki127@gmail.com — Khusus NiftyGlitch & Endorse",
+        url: "mailto:shiroyuuki127@gmail.com",
+        isMailto: true,
+        copyValue: "shiroyuuki127@gmail.com",
+        copyLabel: "Email bisnis konten disalin!",
+        accentBg: "bg-fuchsia-500/15 text-fuchsia-600 dark:text-fuchsia-400",
+        ikon: `<svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>`
       }
     ];
 
@@ -943,19 +956,17 @@
         tahun: "2026",
         deskripsi: "Aplikasi web berbasis React & Python yang memanfaatkan LLM untuk riset topik sains, menyusun kerangka naskah konten pendek, dan menghasilkan prompt storyboard otomatis untuk NiftyGlitch.",
         tools: ["React", "Python", "Tailwind CSS", "AI API"],
-        urlKarya: "https://github.com/namakamu",
-        gradientClass: "from-indigo-600 via-blue-600 to-cyan-500",
+        urlKarya: "https://github.com/Zerfoz/",
+        gradientClass: "from-indigo-600 via-violet-600 to-cyan-500",
         svgArt: `
           <svg viewBox="0 0 200 150" class="w-full h-full opacity-95" fill="none">
-            <rect x="26" y="24" width="148" height="102" rx="14" stroke="white" stroke-opacity="0.55" stroke-width="2.5" fill="white" fill-opacity="0.12"/>
-            <circle cx="44" cy="40" r="3.5" fill="#f87171"/>
-            <circle cx="56" cy="40" r="3.5" fill="#fbbf24"/>
-            <circle cx="68" cy="40" r="3.5" fill="#34d399"/>
-            <path d="M52 72 L40 84 L52 96" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M84 72 L96 84 L84 96" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            <line x1="72" y1="68" x2="64" y2="100" stroke="#67e8f9" stroke-width="2.5" stroke-linecap="round"/>
-            <rect x="112" y="72" width="44" height="8" rx="4" fill="white" fill-opacity="0.88"/>
-            <rect x="112" y="88" width="30" height="8" rx="4" fill="#67e8f9" fill-opacity="0.85"/>
+            <rect x="30" y="24" width="140" height="102" rx="14" stroke="white" stroke-opacity="0.7" stroke-width="2.5" fill="white" fill-opacity="0.12"/>
+            <path d="M52 60 L72 75 L52 90" stroke="#67e8f9" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="82" y1="90" x2="112" y2="90" stroke="white" stroke-width="3.2" stroke-linecap="round"/>
+            <circle cx="142" cy="64" r="14" stroke="#facc15" stroke-width="2.5" fill="#facc15" fill-opacity="0.22"/>
+            <circle cx="42" cy="34" r="3" fill="white"/>
+            <circle cx="164" cy="42" r="3.5" fill="#67e8f9"/>
+            <circle cx="152" cy="122" r="2.5" fill="#facc15"/>
           </svg>
         `
       },
@@ -966,27 +977,7 @@
         tahun: "2026",
         deskripsi: "Seri animasi 3D bergaya cel-shaded/komik untuk NiftyGlitch yang memvisualisasikan fenomena lubang hitam & distorsi ruang-waktu menggunakan shader prosedural di Blender.",
         tools: ["Blender 3D", "Cel-Shader", "After Effects", "AI Ideation"],
-        urlKarya: "https://youtube.com/@niftyglitch",
-        gradientClass: "from-violet-700 via-indigo-700 to-slate-900",
-        svgArt: `
-          <svg viewBox="0 0 200 150" class="w-full h-full opacity-95" fill="none">
-            <circle cx="100" cy="75" r="24" fill="#090b14" stroke="#67e8f9" stroke-width="3.5"/>
-            <ellipse cx="100" cy="75" rx="70" ry="18" transform="rotate(-16 100 75)" stroke="white" stroke-width="2.5" stroke-opacity="0.9"/>
-            <ellipse cx="100" cy="75" rx="52" ry="12" transform="rotate(-16 100 75)" stroke="#f472b6" stroke-width="2.2"/>
-            <circle cx="42" cy="34" r="3" fill="white"/>
-            <circle cx="164" cy="42" r="3.5" fill="#67e8f9"/>
-            <circle cx="152" cy="122" r="2.5" fill="#facc15"/>
-          </svg>
-        `
-      },
-      {
-        id: 3,
-        judul: "Auto-Render & Asset Pipeline Script",
-        kategori: "Software / Dev",
-        tahun: "2025",
-        deskripsi: "Script automasi Python untuk Blender API yang mempercepat batch-rendering, penamaan otomatis, dan sinkronisasi aset 3D ke cloud storage secara terjadwal.",
-        tools: ["Python", "Blender API", "Node.js", "Git"],
-        urlKarya: "https://github.com/namakamu",
+        urlKarya: "https://youtube.com/@niftyglitch?si=1wcmWKaRiEzig8ed",
         gradientClass: "from-emerald-500 via-teal-600 to-cyan-700",
         svgArt: `
           <svg viewBox="0 0 200 150" class="w-full h-full opacity-95" fill="none">
@@ -999,13 +990,13 @@
         `
       },
       {
-        id: 4,
-        judul: "Visual Explainer Mekanika 3D",
-        kategori: "Animasi 3D",
+        id: 3,
+        judul: "Auto-Render & Asset Pipeline Script",
+        kategori: "Software / Dev",
         tahun: "2025",
-        deskripsi: "Animasi breakdown mekanisme mesin dan sistem fisika secara transparan (cutaway 3D) untuk menjelaskan konsep teknologi rumit secara ringkas di TikTok & Reels.",
-        tools: ["Blender 3D", "Geometry Nodes", "DaVinci Resolve"],
-        urlKarya: "https://tiktok.com/@niftyglitch",
+        deskripsi: "Script automasi Python untuk Blender API yang mempercepat batch-rendering, penamaan otomatis, dan sinkronisasi aset 3D ke cloud storage secara terjadwal.",
+        tools: ["Python", "Blender API", "Node.js", "Git"],
+        urlKarya: "https://github.com/Zerfoz/",
         gradientClass: "from-cyan-500 via-blue-600 to-indigo-700",
         svgArt: `
           <svg viewBox="0 0 200 150" class="w-full h-full opacity-95" fill="none">
@@ -1017,13 +1008,13 @@
         `
       },
       {
-        id: 5,
-        judul: "Identitas Visual & Thumbnail NiftyGlitch",
-        kategori: "Desain",
-        tahun: "2026",
-        deskripsi: "Sistem desain visual lengkap untuk kanal NiftyGlitch meliputi palet warna cyber-komik, tipografi modern, template thumbnail YouTube ber-CTR tinggi, dan layout carousel Instagram.",
-        tools: ["Figma", "Photoshop", "Illustrator"],
-        urlKarya: "https://instagram.com/niftyglitch",
+        id: 4,
+        judul: "Visual Explainer Mekanika 3D",
+        kategori: "Animasi 3D",
+        tahun: "2025",
+        deskripsi: "Animasi breakdown mekanisme mesin dan sistem fisika secara transparan (cutaway 3D) untuk menjelaskan konsep teknologi rumit secara ringkas di TikTok & Reels.",
+        tools: ["Blender 3D", "Geometry Nodes", "DaVinci Resolve"],
+        urlKarya: "https://www.tiktok.com/@mikirapaa",
         gradientClass: "from-fuchsia-600 via-purple-600 to-indigo-600",
         svgArt: `
           <svg viewBox="0 0 200 150" class="w-full h-full opacity-95" fill="none">
@@ -1036,13 +1027,13 @@
         `
       },
       {
-        id: 6,
-        judul: "UI Dashboard Analitik Konten AI",
+        id: 5,
+        judul: "Identitas Visual & Thumbnail NiftyGlitch",
         kategori: "Desain",
-        tahun: "2025",
-        deskripsi: "Konsep antarmuka dark-mode dengan elemen glassmorphism untuk memantau performa video, retensi penonton, dan rekomendasi topik berbasis tren secara real-time.",
-        tools: ["Figma", "Design System", "Prototyping"],
-        urlKarya: "https://behance.net",
+        tahun: "2026",
+        deskripsi: "Sistem desain visual lengkap untuk kanal NiftyGlitch meliputi palet warna cyber-komik, tipografi modern, template thumbnail YouTube ber-CTR tinggi, dan layout carousel Instagram.",
+        tools: ["Figma", "Photoshop", "Illustrator"],
+        urlKarya: "https://www.instagram.com/mikirapaa?bqrl=MWJtMzdnMmlsMTkxeg==",
         gradientClass: "from-amber-500 via-orange-600 to-rose-600",
         svgArt: `
           <svg viewBox="0 0 200 150" class="w-full h-full opacity-95" fill="none">
@@ -1051,6 +1042,24 @@
             <rect x="72" y="64" width="18" height="44" rx="5" fill="white" fill-opacity="0.92"/>
             <rect x="100" y="72" width="18" height="36" rx="5" fill="white" fill-opacity="0.68"/>
             <rect x="128" y="46" width="24" height="62" rx="6" fill="#fef08a" fill-opacity="0.95"/>
+          </svg>
+        `
+      },
+      {
+        id: 6,
+        judul: "UI Dashboard Analitik Konten AI",
+        kategori: "Desain",
+        tahun: "2025",
+        deskripsi: "Konsep antarmuka dark-mode dengan elemen glassmorphism untuk memantau performa video, retensi penonton, dan rekomendasi topik berbasis tren secara real-time.",
+        tools: ["Figma", "Design System", "Prototyping"],
+        urlKarya: "https://github.com/Zerfoz/",
+        gradientClass: "from-violet-600 via-indigo-600 to-sky-500",
+        svgArt: `
+          <svg viewBox="0 0 200 150" class="w-full h-full opacity-95" fill="none">
+            <rect x="24" y="24" width="152" height="102" rx="14" stroke="white" stroke-opacity="0.65" stroke-width="2.2" fill="white" fill-opacity="0.14"/>
+            <polyline points="42,98 72,72 104,84 136,48 160,60" stroke="#67e8f9" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="72" cy="72" r="4.5" fill="white"/>
+            <circle cx="136" cy="48" r="4.5" fill="#facc15"/>
           </svg>
         `
       }
@@ -1062,10 +1071,10 @@
     const DAFTAR_AFILIASI = [
       {
         nomor: "01",
-        nama: "Keyboard Mechanical 75% Hot-Swap",
+        nama: "Keyboard Mechanical Wireless 75%",
         kategori: "Gear Coding & 3D",
-        catatan: "Nyaman buat ngoding seharian & shortcut Blender",
-        harga: "Rp780.000",
+        catatan: "Switch tactile empuk & nyaman buat ngoding lama",
+        harga: "Rp699.000",
         platform: "shopee",
         link: "https://shopee.co.id",
         badge: "Favorit",
@@ -1245,7 +1254,7 @@
         localStorage.setItem("nifty_design_theme", isComic ? "comic" : "modern");
       } catch (err) {}
       updateDesignThemeButtonUI();
-      switchTab(tabAktif, false); // Perbarui gaya tab aktif agar sesuai tema
+      switchTab(tabAktif, false);
       showToast(isComic ? "Mode Komik Pop-Art aktif! 💥" : "Kembali ke Tema Modern ✨");
     }
 
@@ -1280,21 +1289,16 @@
       let currentY = 0;
       let scrollY = window.scrollY || 0;
 
-      // Input Mouse / Pointer
       window.addEventListener("pointermove", (e) => {
         if (e.pointerType === "touch") return;
-        const normX = (e.clientX / window.innerWidth - 0.5) * 2;  // -1 .. 1
-        const normY = (e.clientY / window.innerHeight - 0.5) * 2; // -1 .. 1
-        targetX = normX;
-        targetY = normY;
+        targetX = (e.clientX / window.innerWidth - 0.5) * 2;
+        targetY = (e.clientY / window.innerHeight - 0.5) * 2;
       }, { passive: true });
 
-      // Input Scroll Vertikal
       window.addEventListener("scroll", () => {
         scrollY = window.scrollY || 0;
       }, { passive: true });
 
-      // Input Gyroscope HP (DeviceOrientation)
       window.addEventListener("deviceorientation", (e) => {
         if (typeof e.gamma === "number" && typeof e.beta === "number") {
           targetX = Math.max(-1, Math.min(1, e.gamma / 30));
@@ -1302,12 +1306,10 @@
         }
       }, { passive: true });
 
-      // Animation Loop Smooth Lerp
       function animateParallax() {
         currentX += (targetX - currentX) * 0.08;
         currentY += (targetY - currentY) * 0.08;
 
-        // Gerakkan 3 Lapisan Latar Belakang
         layers.forEach((layer) => {
           const depth = parseFloat(layer.dataset.depth || "0.2");
           const moveX = -currentX * depth * 42;
@@ -1315,7 +1317,6 @@
           layer.style.transform = `translate3d(${moveX.toFixed(2)}px, ${moveY.toFixed(2)}px, 0)`;
         });
 
-        // Micro-Parallax 3D Tilt pada Avatar & Kartu Sorotan NiftyGlitch
         const avatarTilt = document.getElementById("avatarTiltBox");
         if (avatarTilt) {
           const rotY = currentX * 8;
@@ -1374,7 +1375,6 @@
         }
       }
 
-      // Aktifkan otomatis saat pointermove non-touch (aman untuk laptop touchscreen!)
       window.addEventListener("pointermove", (e) => {
         if (e.pointerType === "touch") {
           setHandActive(false);
@@ -1392,17 +1392,14 @@
         updateHandPose();
       }, { passive: true });
 
-      // Sembunyikan sementara saat pengguna menyentuh layar
       window.addEventListener("touchstart", () => {
         setHandActive(false);
       }, { passive: true });
 
-      // Sembunyikan saat kursor keluar dari jendela browser
       document.addEventListener("mouseleave", () => {
         setHandActive(false);
       });
 
-      // Pose Klik & Efek Percikan
       window.addEventListener("pointerdown", (e) => {
         if (e.pointerType === "touch") return;
         isMouseDown = true;
@@ -1415,7 +1412,6 @@
         updateHandPose();
       });
 
-      // Loop animasi spring/lerp halus
       function animateHand() {
         if (isActive) {
           handX += (mouseX - handX) * 0.32;
@@ -1433,9 +1429,6 @@
       requestAnimationFrame(animateHand);
     }
 
-    /**
-     * Memunculkan efek percikan kecil (ring di Modern, atau "CLICK!"/"ZAP!" di Komik)
-     */
     function spawnClickBurst(x, y) {
       const isComic = document.documentElement.classList.contains("comic-theme");
       const burst = document.createElement("div");
@@ -1516,10 +1509,10 @@
     }
 
     // =========================================================================
-    // RENDER KONTEN (PROFIL, NIFTYGLITCH, LINK, PORTOFOLIO, AFILIASI)
+    // RENDER PROFIL, SOROTAN NIFTYGLITCH & DAFTAR LINK
     // =========================================================================
     function renderProfil() {
-      document.title = `${PROFIL_DATA.nama} (${BRAND_KONTEN.judul}) — Link, Portofolio & Rekomendasi`;
+      document.title = `${PROFIL_DATA.nama} (${PROFIL_DATA.username}) • ${BRAND_KONTEN.judul} — Link, Portofolio & Rekomendasi`;
       document.getElementById("profileName").textContent = PROFIL_DATA.nama;
       document.getElementById("profileUsername").textContent = PROFIL_DATA.username;
       document.getElementById("profileHeadline").textContent = PROFIL_DATA.headline;
@@ -1529,35 +1522,41 @@
       const avatarImg = document.getElementById("profileAvatar");
       avatarImg.src = PROFIL_DATA.avatarUrl;
       avatarImg.onerror = () => {
-        avatarImg.src = "https://placehold.co/300x300/4f46e5/ffffff?text=NG";
+        avatarImg.onerror = null;
+        avatarImg.src = "https://placehold.co/300x300/4f46e5/ffffff?text=MF";
       };
 
       document.getElementById("ctaButton").href = PROFIL_DATA.ctaUrl;
-      document.getElementById("footerText").textContent = `© ${PROFIL_DATA.tahunCopyright} ${PROFIL_DATA.nama} • ${BRAND_KONTEN.judul}.`;
+      document.getElementById("footerText").textContent = `© ${PROFIL_DATA.tahunCopyright} ${PROFIL_DATA.nama} • ${BRAND_KONTEN.judul}`;
     }
 
     function renderFeaturedBrand() {
       const container = document.getElementById("featuredBrandContainer");
       if (!container) return;
 
-      const buttonsMarkup = BRAND_KONTEN.tautan.map((sosmed) => `
-        <a
-          href="${escapeHtml(sosmed.url)}"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="comic-btn flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition-all duration-200 active:scale-95 ${sosmed.btnClass}"
-        >
-          ${sosmed.ikon}
-          <span>${escapeHtml(sosmed.nama)}</span>
-        </a>
-      `).join("");
+      const buttonsMarkup = BRAND_KONTEN.tautan.map((sosmed) => {
+        const targetAttrs = sosmed.isMailto ? "" : `target="_blank" rel="noopener noreferrer"`;
+        const spanClass = sosmed.fullWidth ? "col-span-2" : "";
+        return `
+          <a
+            href="${escapeHtml(sosmed.url)}"
+            ${targetAttrs}
+            class="comic-btn ${spanClass} flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl text-xs font-bold transition-all duration-200 active:scale-95 ${sosmed.btnClass}"
+          >
+            ${sosmed.ikon}
+            <span class="truncate">${escapeHtml(sosmed.nama)}</span>
+          </a>
+        `;
+      }).join("");
 
       container.innerHTML = `
         <div id="spotlightTiltCard" class="tilt-card comic-spotlight-wrap p-[1.5px] rounded-3xl bg-gradient-to-r from-cyan-400 via-indigo-500 to-fuchsia-500 shadow-lg shadow-cyan-500/20">
           <div class="comic-spotlight-inner relative overflow-hidden rounded-[22.5px] p-4 sm:p-5 bg-white/95 dark:bg-[#111322]/95 backdrop-blur-xl">
-            <!-- Stiker Komik GLITCH! -->
-            <span class="comic-only comic-sticker absolute -top-1 right-4 px-2.5 py-0.5 rounded-md bg-cyan-400 text-slate-950 text-xs rotate-6 select-none z-20">
-              GLITCH!
+            <span class="comic-only comic-sticker absolute -top-1 right-4 px-2.5 py-0.5 rounded-md bg-yellow-300 text-slate-950 text-xs rotate-6 select-none z-20">
+              POW!
+            </span>
+            <span class="comic-only comic-sticker absolute bottom-2 right-3 px-2 py-0.5 rounded-md bg-cyan-400 text-slate-950 text-[10px] -rotate-6 select-none z-20">
+              CLICK!
             </span>
 
             <div class="modern-only absolute -right-10 -top-10 w-32 h-32 rounded-full bg-cyan-400/20 dark:bg-cyan-400/15 blur-2xl pointer-events-none"></div>
@@ -1581,7 +1580,7 @@
                 ${escapeHtml(BRAND_KONTEN.deskripsi)}
               </p>
 
-              <div class="mt-4 grid grid-cols-3 gap-2">
+              <div class="mt-4 grid grid-cols-2 gap-2">
                 ${buttonsMarkup}
               </div>
             </div>
@@ -1596,113 +1595,170 @@
       quickRow.innerHTML = "";
       container.innerHTML = "";
 
+      const igPersonal = DAFTAR_LINK.find((i) => i.id === "instagram-personal");
       const githubItem = DAFTAR_LINK.find((i) => i.id === "github");
-      const linkedinItem = DAFTAR_LINK.find((i) => i.id === "linkedin");
-      const igItem = DAFTAR_LINK.find((i) => i.id === "instagram");
+      const waItem = DAFTAR_LINK.find((i) => i.id === "whatsapp");
       const ytBrand = BRAND_KONTEN.tautan.find((i) => i.id === "youtube");
       const ttBrand = BRAND_KONTEN.tautan.find((i) => i.id === "tiktok");
+      const fbBrand = BRAND_KONTEN.tautan.find((i) => i.id === "facebook");
 
+      // Baris 6 Ikon Cepat di bawah bio
       const quickItems = [
-        githubItem && { nama: "GitHub", url: githubItem.url, ikon: githubItem.ikon, color: "text-slate-800 dark:text-white" },
-        linkedinItem && { nama: "LinkedIn", url: linkedinItem.url, ikon: linkedinItem.ikon, color: "text-sky-600 dark:text-sky-400" },
-        igItem && { nama: "Instagram", url: igItem.url, ikon: igItem.ikon, color: "text-fuchsia-600 dark:text-fuchsia-400" },
-        ytBrand && { nama: `YouTube (${BRAND_KONTEN.judul})`, url: ytBrand.url, ikon: ytBrand.ikon.replace("w-4 h-4", "w-5 h-5"), color: "text-red-500 dark:text-red-400" },
-        ttBrand && { nama: `TikTok (${BRAND_KONTEN.judul})`, url: ttBrand.url, ikon: ttBrand.ikon.replace("w-4 h-4", "w-5 h-5"), color: "text-cyan-600 dark:text-cyan-400" }
+        igPersonal && { nama: "Instagram Pribadi (@zaelthyr)", url: igPersonal.url, ikon: igPersonal.ikon, color: "text-pink-600 dark:text-pink-400" },
+        githubItem && { nama: "GitHub (@Zerfoz)", url: "https://github.com/Zerfoz/", ikon: githubItem.ikon, color: "text-slate-800 dark:text-white" },
+        ytBrand && { nama: "YouTube (NiftyGlitch)", url: ytBrand.url, ikon: ytBrand.ikon.replace("w-4 h-4", "w-5 h-5"), color: "text-red-500 dark:text-red-400" },
+        ttBrand && { nama: "TikTok (@mikirapaa)", url: ttBrand.url, ikon: ttBrand.ikon.replace("w-4 h-4", "w-5 h-5"), color: "text-cyan-600 dark:text-cyan-400" },
+        fbBrand && { nama: "Facebook (NiftyGlitch)", url: fbBrand.url, ikon: fbBrand.ikon.replace("w-4 h-4", "w-5 h-5"), color: "text-blue-600 dark:text-blue-400" },
+        waItem && { nama: "WhatsApp (0813-5538-1865)", url: waItem.url, ikon: waItem.ikon, color: "text-emerald-600 dark:text-emerald-400" }
       ].filter(Boolean);
 
       quickItems.forEach((item) => {
-        const quickBtn = document.createElement("a");
-        quickBtn.href = item.url;
-        quickBtn.target = "_blank";
-        quickBtn.rel = "noopener noreferrer";
-        quickBtn.title = item.nama;
-        quickBtn.setAttribute("aria-label", item.nama);
-        quickBtn.className = `comic-btn w-11 h-11 rounded-2xl flex items-center justify-center bg-white/85 dark:bg-white/[0.06] hover:bg-white dark:hover:bg-white/[0.12] border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-sm transition-all duration-200 hover:-translate-y-0.5 active:scale-95 ${item.color}`;
-        quickBtn.innerHTML = item.ikon;
-        quickRow.appendChild(quickBtn);
+        const a = document.createElement("a");
+        a.href = item.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.title = item.nama;
+        a.setAttribute("aria-label", item.nama);
+        a.className = `comic-btn w-10 h-10 rounded-full flex items-center justify-center bg-white/85 dark:bg-white/[0.06] hover:bg-white dark:hover:bg-white/[0.14] border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-sm transition-all duration-200 hover:-translate-y-0.5 active:scale-95 ${item.color}`;
+        a.innerHTML = item.ikon;
+        quickRow.appendChild(a);
       });
 
+      // Daftar Kartu Tautan Lebar + Tombol Salin Cepat
       DAFTAR_LINK.forEach((item) => {
-        const card = document.createElement("a");
-        card.href = item.url;
-        card.target = "_blank";
-        card.rel = "noopener noreferrer";
-        card.className = "comic-card interactive-card group flex items-center gap-3.5 p-3.5 rounded-2xl bg-white/85 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/[0.09] border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-glass-light dark:shadow-glass-dark transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-400/50 dark:hover:border-cyan-400/40 active:scale-[0.98]";
+        const wrapper = document.createElement("div");
+        wrapper.className = "comic-card group relative flex items-center gap-3 p-3.5 rounded-2xl bg-white/85 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/[0.09] border border-slate-200/80 dark:border-white/[0.08] backdrop-blur-xl shadow-glass-light dark:shadow-glass-dark transition-all duration-200";
 
-        card.innerHTML = `
-          <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 ${item.accentBg} transition-transform duration-200 group-hover:scale-105">
-            ${item.ikon}
-          </div>
-          <div class="flex-1 min-w-0">
-            <h3 class="text-sm font-bold text-slate-900 dark:text-white truncate group-hover:text-indigo-600 dark:group-hover:text-cyan-300 transition-colors">
-              ${escapeHtml(item.nama)}
-            </h3>
-            <p class="text-xs text-slate-500 dark:text-slate-400 truncate mt-0.5">
-              ${escapeHtml(item.subjudul)}
-            </p>
-          </div>
-          <div class="w-8 h-8 rounded-full flex items-center justify-center text-slate-400 dark:text-slate-500 group-hover:text-indigo-600 dark:group-hover:text-cyan-400 group-hover:translate-x-0.5 transition-all shrink-0">
-            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
+        const targetAttrs = item.isMailto ? "" : `target="_blank" rel="noopener noreferrer"`;
+
+        wrapper.innerHTML = `
+          <a
+            href="${escapeHtml(item.url)}"
+            ${targetAttrs}
+            class="flex items-center gap-3.5 flex-1 min-w-0"
+          >
+            <div class="w-11 h-11 rounded-xl shrink-0 flex items-center justify-center ${item.accentBg}">
+              ${item.ikon}
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="text-sm font-bold text-slate-900 dark:text-white truncate group-hover:text-indigo-600 dark:group-hover:text-cyan-300 transition-colors">
+                ${escapeHtml(item.nama)}
+              </div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 truncate mt-0.5">
+                ${escapeHtml(item.subjudul)}
+              </div>
+            </div>
+          </a>
+          <div class="flex items-center gap-1.5 shrink-0">
+            ${item.copyValue ? `
+              <button
+                type="button"
+                data-copy="${escapeHtml(item.copyValue)}"
+                data-copy-label="${escapeHtml(item.copyLabel || 'Berhasil disalin!')}"
+                title="Salin"
+                aria-label="Salin ${escapeHtml(item.nama)}"
+                class="copy-item-btn px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-slate-100 hover:bg-indigo-100 dark:bg-white/[0.08] dark:hover:bg-cyan-500/20 text-slate-600 dark:text-slate-300 hover:text-indigo-700 dark:hover:text-cyan-300 transition-all active:scale-95"
+              >
+                Salin
+              </button>
+            ` : ""}
+            <a
+              href="${escapeHtml(item.url)}"
+              ${targetAttrs}
+              aria-label="Buka ${escapeHtml(item.nama)}"
+              class="p-1.5 rounded-xl text-slate-400 dark:text-slate-500 group-hover:text-indigo-500 dark:group-hover:text-cyan-400 group-hover:translate-x-0.5 transition-all"
+            >
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
           </div>
         `;
-        container.appendChild(card);
+
+        container.appendChild(wrapper);
+      });
+
+      // Pasang event listener untuk semua tombol Salin cepat
+      container.querySelectorAll(".copy-item-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const val = btn.dataset.copy || "";
+          const msg = btn.dataset.copyLabel || "Berhasil disalin!";
+          copyText(val, msg);
+        });
       });
     }
 
+    // =========================================================================
+    // RENDER PORTOFOLIO (FILTER, GRID & MODAL DETAIL)
+    // =========================================================================
     function renderPortfolioFilters() {
-      const filterContainer = document.getElementById("portfolioFilters");
-      filterContainer.innerHTML = "";
+      const container = document.getElementById("portfolioFilters");
+      container.innerHTML = "";
 
-      KATEGORI_PORTOFOLIO.forEach((kategori) => {
-        const isActive = kategori === kategoriPortofolioAktif;
+      KATEGORI_PORTOFOLIO.forEach((kat) => {
+        const isActive = kategoriPortofolioAktif === kat;
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.textContent = kategori;
+        btn.textContent = kat;
         btn.className = isActive
-          ? "comic-btn px-3.5 py-2 rounded-full text-xs font-bold whitespace-nowrap bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-md shadow-indigo-500/25 transition-all active:scale-95"
-          : "comic-btn px-3.5 py-2 rounded-full text-xs font-semibold whitespace-nowrap bg-white/80 dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10 border border-slate-200/80 dark:border-white/10 transition-all active:scale-95";
+          ? "comic-btn shrink-0 px-3.5 py-2 rounded-full text-xs font-bold bg-indigo-600 text-white shadow-md shadow-indigo-500/25 transition-all active:scale-95"
+          : "comic-btn shrink-0 px-3.5 py-2 rounded-full text-xs font-bold bg-white/85 dark:bg-white/[0.06] text-slate-600 dark:text-slate-300 border border-slate-200/80 dark:border-white/10 hover:bg-white dark:hover:bg-white/[0.12] transition-all active:scale-95";
 
         btn.addEventListener("click", () => {
-          kategoriPortofolioAktif = kategori;
+          kategoriPortofolioAktif = kat;
           renderPortfolioFilters();
           renderPortfolioGrid();
         });
-        filterContainer.appendChild(btn);
+
+        container.appendChild(btn);
       });
     }
 
     function renderPortfolioGrid() {
       const grid = document.getElementById("portfolioGrid");
-      const countBadge = document.getElementById("portfolioCountBadge");
+      const badge = document.getElementById("portfolioCountBadge");
+      grid.innerHTML = "";
 
-      const items = kategoriPortofolioAktif === "Semua"
+      const filtered = kategoriPortofolioAktif === "Semua"
         ? DAFTAR_PORTOFOLIO
         : DAFTAR_PORTOFOLIO.filter((item) => item.kategori === kategoriPortofolioAktif);
 
-      countBadge.textContent = `${items.length} Karya`;
-      grid.innerHTML = "";
+      badge.textContent = `${filtered.length} Karya`;
 
-      items.forEach((item) => {
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-2 text-center py-10 px-4 rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/10">
+            <p class="text-sm font-bold text-slate-700 dark:text-slate-200">Belum ada karya di kategori ini.</p>
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach((item) => {
         const card = document.createElement("button");
         card.type = "button";
-        card.className = "comic-card interactive-card group text-left flex flex-col overflow-hidden rounded-2xl bg-white/85 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/[0.09] border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-glass-light dark:shadow-glass-dark transition-all duration-200 hover:-translate-y-1 hover:border-indigo-400/50 dark:hover:border-cyan-400/40 active:scale-[0.98]";
+        card.className = "comic-card interactive-card group text-left rounded-2xl overflow-hidden bg-white/85 dark:bg-white/[0.05] border border-slate-200/80 dark:border-white/[0.08] backdrop-blur-xl shadow-glass-light dark:shadow-glass-dark transition-all duration-200 hover:-translate-y-1 active:scale-[0.98] flex flex-col";
 
         card.innerHTML = `
-          <div class="relative w-full aspect-[4/3] bg-gradient-to-br ${item.gradientClass} overflow-hidden">
-            <div class="w-full h-full flex items-center justify-center transition-transform duration-500 group-hover:scale-105">${item.svgArt}</div>
-            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full text-[10px] font-bold bg-black/55 text-white backdrop-blur-md border border-white/15">
+          <div class="relative w-full aspect-[4/3] bg-gradient-to-br ${item.gradientClass} overflow-hidden flex items-center justify-center p-3">
+            <div class="w-full h-full transition-transform duration-300 group-hover:scale-105">
+              ${item.svgArt}
+            </div>
+            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-black/45 text-white backdrop-blur-md">
               ${escapeHtml(item.kategori)}
             </span>
           </div>
-          <div class="p-3 flex flex-col flex-1 justify-between">
-            <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 dark:text-white leading-snug line-clamp-2 group-hover:text-indigo-600 dark:group-hover:text-cyan-300 transition-colors">
-              ${escapeHtml(item.judul)}
-            </h3>
-            <div class="mt-2 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white leading-snug line-clamp-2 group-hover:text-indigo-600 dark:group-hover:text-cyan-300 transition-colors">
+                ${escapeHtml(item.judul)}
+              </h3>
+            </div>
+            <div class="mt-2 flex items-center justify-between text-[11px] text-slate-400 dark:text-slate-500">
               <span>${escapeHtml(item.tahun)}</span>
-              <span class="font-bold text-indigo-600 dark:text-cyan-400 group-hover:underline">Detail →</span>
+              <span class="font-bold text-indigo-600 dark:text-cyan-400">Detail →</span>
             </div>
           </div>
         `;
@@ -1712,70 +1768,121 @@
       });
     }
 
-    function renderAffiliateFilters() {
-      const filterContainer = document.getElementById("affiliateFilters");
-      filterContainer.innerHTML = "";
+    function openPortfolioModal(item) {
+      const modal = document.getElementById("portfolioModal");
+      const backdrop = document.getElementById("modalBackdrop");
+      const panel = document.getElementById("modalPanel");
 
-      KATEGORI_AFILIASI.forEach((kategori) => {
-        const isActive = kategori === kategoriAfiliasiAktif;
+      document.getElementById("modalPreview").innerHTML = `
+        <div class="w-full h-full bg-gradient-to-br ${item.gradientClass} flex items-center justify-center p-6">
+          ${item.svgArt}
+        </div>
+      `;
+      document.getElementById("modalCategory").textContent = item.kategori;
+      document.getElementById("modalMeta").textContent = `Tahun ${item.tahun}`;
+      document.getElementById("modalTitle").textContent = item.judul;
+      document.getElementById("modalDescription").textContent = item.deskripsi;
+      document.getElementById("modalActionLink").href = item.urlKarya;
+
+      const toolsEl = document.getElementById("modalTools");
+      toolsEl.innerHTML = item.tools.map((tool) => `
+        <span class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-100 dark:bg-white/[0.08] text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-white/10">
+          ${escapeHtml(tool)}
+        </span>
+      `).join("");
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+
+      requestAnimationFrame(() => {
+        backdrop.classList.remove("opacity-0");
+        panel.classList.remove("opacity-0", "translate-y-8", "sm:scale-95");
+      });
+    }
+
+    function closePortfolioModal() {
+      const modal = document.getElementById("portfolioModal");
+      const backdrop = document.getElementById("modalBackdrop");
+      const panel = document.getElementById("modalPanel");
+
+      if (modal.classList.contains("hidden")) return;
+
+      backdrop.classList.add("opacity-0");
+      panel.classList.add("opacity-0", "translate-y-8", "sm:scale-95");
+
+      setTimeout(() => {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+        document.body.style.overflow = "";
+      }, 200);
+    }
+
+    // =========================================================================
+    // RENDER KATALOG AFILIASI (FILTER, PENCARIAN NOMOR/NAMA & GRID)
+    // =========================================================================
+    function renderAffiliateFilters() {
+      const container = document.getElementById("affiliateFilters");
+      container.innerHTML = "";
+
+      KATEGORI_AFILIASI.forEach((kat) => {
+        const isActive = kategoriAfiliasiAktif === kat;
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.textContent = kategori;
+        btn.textContent = kat;
         btn.className = isActive
-          ? "comic-btn px-3.5 py-2 rounded-full text-xs font-bold whitespace-nowrap bg-gradient-to-r from-indigo-600 to-cyan-500 text-white shadow-md shadow-indigo-500/25 transition-all active:scale-95"
-          : "comic-btn px-3.5 py-2 rounded-full text-xs font-semibold whitespace-nowrap bg-white/80 dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10 border border-slate-200/80 dark:border-white/10 transition-all active:scale-95";
+          ? "comic-btn shrink-0 px-3.5 py-2 rounded-full text-xs font-bold bg-cyan-600 text-white shadow-md shadow-cyan-500/25 transition-all active:scale-95"
+          : "comic-btn shrink-0 px-3.5 py-2 rounded-full text-xs font-bold bg-white/85 dark:bg-white/[0.06] text-slate-600 dark:text-slate-300 border border-slate-200/80 dark:border-white/10 hover:bg-white dark:hover:bg-white/[0.12] transition-all active:scale-95";
 
         btn.addEventListener("click", () => {
-          kategoriAfiliasiAktif = kategori;
+          kategoriAfiliasiAktif = kat;
           renderAffiliateFilters();
           renderAffiliateGrid();
         });
-        filterContainer.appendChild(btn);
+
+        container.appendChild(btn);
       });
     }
 
     function renderAffiliateGrid() {
       const grid = document.getElementById("affiliateGrid");
-      const countBadge = document.getElementById("affiliateCountBadge");
-      const queryRaw = kataKunciAfiliasi.trim().toLowerCase();
-      const queryCleanNumber = queryRaw.replace(/^#/, "");
+      const badge = document.getElementById("affiliateCountBadge");
+      grid.innerHTML = "";
+
+      const rawQuery = kataKunciAfiliasi.trim().toLowerCase();
+      const normalizedNumberQuery = rawQuery.replace(/^#/, "").replace(/^0+/, "");
 
       const filtered = DAFTAR_AFILIASI.filter((produk) => {
-        const cocokKategori = kategoriAfiliasiAktif === "Semua" || produk.kategori === kategoriAfiliasiAktif;
-        if (!cocokKategori) return false;
-        if (!queryRaw) return true;
+        const matchKategori = kategoriAfiliasiAktif === "Semua" || produk.kategori === kategoriAfiliasiAktif;
+        if (!matchKategori) return false;
 
-        const nomorAsli = String(produk.nomor).toLowerCase();
-        const nomorTanpaNol = String(parseInt(produk.nomor, 10));
-        const cocokNomor =
-          nomorAsli === queryCleanNumber ||
-          nomorAsli.includes(queryCleanNumber) ||
-          nomorTanpaNol === queryCleanNumber ||
-          `#${nomorAsli}`.includes(queryRaw);
+        if (!rawQuery) return true;
 
-        const cocokTeks =
-          produk.nama.toLowerCase().includes(queryRaw) ||
-          produk.catatan.toLowerCase().includes(queryRaw) ||
-          produk.kategori.toLowerCase().includes(queryRaw) ||
-          produk.platform.toLowerCase().includes(queryRaw);
+        const nomorClean = produk.nomor.toLowerCase();
+        const nomorNoZero = nomorClean.replace(/^0+/, "");
+        const matchNomor =
+          nomorClean.includes(rawQuery.replace(/^#/, "")) ||
+          (normalizedNumberQuery !== "" && nomorNoZero === normalizedNumberQuery);
 
-        return cocokNomor || cocokTeks;
+        const matchTeks =
+          produk.nama.toLowerCase().includes(rawQuery) ||
+          produk.catatan.toLowerCase().includes(rawQuery) ||
+          produk.kategori.toLowerCase().includes(rawQuery);
+
+        return matchNomor || matchTeks;
       });
 
-      countBadge.textContent = `${filtered.length} Produk`;
-      grid.innerHTML = "";
+      badge.textContent = `${filtered.length} Produk`;
 
       if (filtered.length === 0) {
         grid.innerHTML = `
-          <div class="comic-card col-span-2 flex flex-col items-center justify-center text-center py-10 px-4 rounded-3xl bg-white/75 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/10">
+          <div class="comic-card col-span-2 text-center py-10 px-5 rounded-2xl bg-white/80 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/10">
             <p class="text-sm font-bold text-slate-800 dark:text-white">Produk tidak ditemukan</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-[240px]">
-              Coba cek ulang nomor produk (misal: 01) atau reset filter pencarianmu.
-            </p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Coba ketik nomor lain (mis. 01–08) atau reset pencarian.</p>
             <button
               id="resetAffiliateBtn"
               type="button"
-              class="comic-btn mt-4 px-4 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white transition-all active:scale-95"
+              class="comic-btn mt-4 px-4 py-2 rounded-xl text-xs font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition-all active:scale-95"
             >
               Tampilkan Semua Produk
             </button>
@@ -1786,8 +1893,13 @@
           resetBtn.addEventListener("click", () => {
             kataKunciAfiliasi = "";
             kategoriAfiliasiAktif = "Semua";
-            document.getElementById("affiliateSearchInput").value = "";
-            toggleClearSearchBtn();
+            const input = document.getElementById("affiliateSearchInput");
+            const clearBtn = document.getElementById("clearSearchBtn");
+            if (input) input.value = "";
+            if (clearBtn) {
+              clearBtn.classList.add("hidden");
+              clearBtn.classList.remove("flex");
+            }
             renderAffiliateFilters();
             renderAffiliateGrid();
           });
@@ -1796,127 +1908,123 @@
       }
 
       filtered.forEach((produk) => {
-        const stylePlatform = PLATFORM_STYLE[produk.platform] || PLATFORM_STYLE.website;
-        const card = document.createElement("article");
-        card.className = "comic-card interactive-card group flex flex-col overflow-hidden rounded-2xl bg-white/85 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/[0.08] border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-glass-light dark:shadow-glass-dark transition-all duration-200 hover:-translate-y-1 hover:border-indigo-400/50 dark:hover:border-cyan-400/40";
-
-        const badgeOpsionalMarkup = produk.badge
-          ? `<span class="absolute top-2 right-2 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-400 text-slate-950 shadow-sm">${escapeHtml(produk.badge)}</span>`
-          : "";
+        const pStyle = PLATFORM_STYLE[produk.platform] || PLATFORM_STYLE.website;
+        const card = document.createElement("div");
+        card.className = "comic-card rounded-2xl overflow-hidden bg-white/85 dark:bg-white/[0.05] border border-slate-200/80 dark:border-white/[0.08] backdrop-blur-xl shadow-glass-light dark:shadow-glass-dark flex flex-col justify-between";
 
         card.innerHTML = `
-          <div class="relative w-full aspect-[4/3] bg-gradient-to-br ${produk.gradientClass} overflow-hidden">
-            <div class="w-full h-full flex items-center justify-center transition-transform duration-500 group-hover:scale-110">${produk.ikon}</div>
-            <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-lg text-[11px] font-extrabold tracking-wide bg-slate-950/85 text-white backdrop-blur-md border border-white/20 shadow-md">
-              #${escapeHtml(produk.nomor)}
-            </span>
-            ${badgeOpsionalMarkup}
-          </div>
-
-          <div class="p-3 flex flex-col flex-1 justify-between">
-            <div>
-              <h3 class="text-xs sm:text-[13px] font-extrabold text-slate-900 dark:text-white leading-snug line-clamp-2">
+          <div>
+            <div class="relative w-full aspect-[4/3] bg-gradient-to-br ${produk.gradientClass} flex items-center justify-center p-3">
+              ${produk.ikon}
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded-lg text-[11px] font-extrabold bg-slate-950/75 text-yellow-300 backdrop-blur-md">
+                #${escapeHtml(produk.nomor)}
+              </span>
+              ${produk.badge ? `
+                <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-white/90 text-slate-900 shadow-sm">
+                  ${escapeHtml(produk.badge)}
+                </span>
+              ` : ""}
+            </div>
+            <div class="p-3">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-cyan-400">
+                ${escapeHtml(produk.kategori)}
+              </div>
+              <h3 class="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white leading-snug mt-0.5 line-clamp-2">
                 ${escapeHtml(produk.nama)}
               </h3>
-              <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 line-clamp-1">
+              <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed mt-1 line-clamp-2">
                 ${escapeHtml(produk.catatan)}
               </p>
-              <p class="text-xs font-extrabold text-indigo-600 dark:text-cyan-400 mt-2">
-                ${escapeHtml(produk.harga)}
-              </p>
             </div>
-
+          </div>
+          <div class="px-3 pb-3 pt-1">
+            <div class="text-xs font-extrabold text-slate-800 dark:text-slate-100 mb-2">
+              ${escapeHtml(produk.harga)}
+            </div>
             <a
               href="${escapeHtml(produk.link)}"
               target="_blank"
               rel="noopener noreferrer"
-              class="comic-btn mt-3 w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-[11px] font-bold transition-all duration-200 active:scale-95 ${stylePlatform.btnClass}"
+              class="comic-btn w-full inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl text-[11px] font-extrabold transition-all active:scale-95 ${pStyle.btnClass}"
             >
-              <span class="truncate">${escapeHtml(stylePlatform.label)}</span>
+              <span class="truncate">${escapeHtml(pStyle.label)}</span>
               <svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
               </svg>
             </a>
           </div>
         `;
+
         grid.appendChild(card);
       });
     }
 
-    function toggleClearSearchBtn() {
+    // =========================================================================
+    // EVENT LISTENERS & UTILITAS (SALIN TEKS, TOAST, ESCAPE HTML)
+    // =========================================================================
+    function setupEventListeners() {
+      // Tombol Bagikan Halaman
+      document.getElementById("shareBtn").addEventListener("click", () => {
+        copyText(window.location.href, "Link halaman berhasil disalin!");
+      });
+
+      // Tombol Tema Desain (Modern <-> Komik)
+      document.getElementById("designThemeBtn").addEventListener("click", toggleDesignTheme);
+
+      // Tombol Mode Gelap / Terang
+      document.getElementById("themeToggleBtn").addEventListener("click", toggleColorMode);
+
+      // Navigasi 3 Tab Utama
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab, true));
+      });
+
+      // Sinkronisasi jika hash URL berubah
+      window.addEventListener("hashchange", initTabFromUrl);
+
+      // Input Pencarian Afiliasi
+      const searchInput = document.getElementById("affiliateSearchInput");
       const clearBtn = document.getElementById("clearSearchBtn");
-      if (kataKunciAfiliasi.length > 0) {
-        clearBtn.classList.remove("hidden");
-        clearBtn.classList.add("flex");
-      } else {
+
+      searchInput.addEventListener("input", (e) => {
+        kataKunciAfiliasi = e.target.value;
+        if (kataKunciAfiliasi.length > 0) {
+          clearBtn.classList.remove("hidden");
+          clearBtn.classList.add("flex");
+        } else {
+          clearBtn.classList.add("hidden");
+          clearBtn.classList.remove("flex");
+        }
+        renderAffiliateGrid();
+      });
+
+      clearBtn.addEventListener("click", () => {
+        kataKunciAfiliasi = "";
+        searchInput.value = "";
         clearBtn.classList.add("hidden");
         clearBtn.classList.remove("flex");
-      }
-    }
-
-    // =========================================================================
-    // MODAL PORTOFOLIO, SALIN LINK & TOAST
-    // =========================================================================
-    function openPortfolioModal(item) {
-      const modal = document.getElementById("portfolioModal");
-      const backdrop = document.getElementById("modalBackdrop");
-      const panel = document.getElementById("modalPanel");
-
-      const previewEl = document.getElementById("modalPreview");
-      previewEl.className = `w-full h-56 sm:h-60 relative overflow-hidden bg-gradient-to-br ${item.gradientClass}`;
-      previewEl.innerHTML = `<div class="w-full h-full flex items-center justify-center p-4">${item.svgArt}</div>`;
-
-      document.getElementById("modalCategory").textContent = item.kategori;
-      document.getElementById("modalMeta").textContent = `Tahun ${item.tahun}`;
-      document.getElementById("modalTitle").textContent = item.judul;
-      document.getElementById("modalDescription").textContent = item.deskripsi;
-      document.getElementById("modalActionLink").href = item.urlKarya;
-
-      const toolsEl = document.getElementById("modalTools");
-      toolsEl.innerHTML = "";
-      (item.tools || []).forEach((tool) => {
-        const badge = document.createElement("span");
-        badge.className = "px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-white/10 text-slate-600 dark:text-slate-300";
-        badge.textContent = tool;
-        toolsEl.appendChild(badge);
+        renderAffiliateGrid();
+        searchInput.focus();
       });
 
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
-      document.body.style.overflow = "hidden";
-
-      requestAnimationFrame(() => {
-        backdrop.classList.remove("opacity-0");
-        backdrop.classList.add("opacity-100");
-        panel.classList.remove("opacity-0", "translate-y-8", "sm:scale-95");
-        panel.classList.add("opacity-100", "translate-y-0", "sm:scale-100");
+      // Modal Portofolio
+      document.getElementById("closeModalBtn").addEventListener("click", closePortfolioModal);
+      document.getElementById("modalBackdrop").addEventListener("click", closePortfolioModal);
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closePortfolioModal();
       });
     }
 
-    function closePortfolioModal() {
-      const modal = document.getElementById("portfolioModal");
-      const backdrop = document.getElementById("modalBackdrop");
-      const panel = document.getElementById("modalPanel");
-
-      backdrop.classList.remove("opacity-100");
-      backdrop.classList.add("opacity-0");
-      panel.classList.remove("opacity-100", "translate-y-0", "sm:scale-100");
-      panel.classList.add("opacity-0", "translate-y-8", "sm:scale-95");
-
-      setTimeout(() => {
-        modal.classList.add("hidden");
-        modal.classList.remove("flex");
-        document.body.style.overflow = "";
-      }, 200);
-    }
-
-    function copyPageUrl() {
-      const currentUrl = window.location.href;
+    /**
+     * Menyalin teks ke clipboard menggunakan execCommand('copy') agar aman di dalam iFrame
+     */
+    function copyText(text, successMessage = "Berhasil disalin!") {
       try {
         const tempInput = document.createElement("textarea");
-        tempInput.value = currentUrl;
+        tempInput.value = text;
         tempInput.setAttribute("readonly", "");
         tempInput.style.position = "fixed";
+        tempInput.style.top = "-9999px";
         tempInput.style.opacity = "0";
         document.body.appendChild(tempInput);
         tempInput.select();
@@ -1925,20 +2033,21 @@
         document.body.removeChild(tempInput);
 
         if (copied) {
-          showToast(tabAktif === "rekomendasi" ? "Link katalog rekomendasi disalin!" : "Link halaman berhasil disalin!");
+          showToast(successMessage);
         } else {
-          showToast("Salin link langsung dari bilah alamat.");
+          showToast("Gagal menyalin otomatis, silakan salin manual.");
         }
       } catch (err) {
-        showToast("Gagal menyalin otomatis. Salin dari browser.");
+        showToast("Gagal menyalin otomatis, silakan salin manual.");
       }
     }
 
-    function showToast(pesan) {
+    function showToast(message) {
       const toast = document.getElementById("toastNotification");
-      const toastMsg = document.getElementById("toastMessage");
-      toastMsg.textContent = pesan;
+      const msgEl = document.getElementById("toastMessage");
+      if (!toast || !msgEl) return;
 
+      msgEl.textContent = message;
       toast.classList.remove("opacity-0", "translate-y-4");
       toast.classList.add("opacity-100", "translate-y-0");
 
@@ -1950,58 +2059,13 @@
     }
 
     function escapeHtml(str) {
-      return String(str)
+      if (typeof str !== "string") return "";
+      return str
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#039;");
-    }
-
-    // =========================================================================
-    // EVENT LISTENERS
-    // =========================================================================
-    function setupEventListeners() {
-      document.getElementById("themeToggleBtn").addEventListener("click", toggleColorMode);
-      document.getElementById("designThemeBtn").addEventListener("click", toggleDesignTheme);
-      document.getElementById("shareBtn").addEventListener("click", copyPageUrl);
-
-      document.querySelectorAll(".tab-btn").forEach((btn) => {
-        btn.addEventListener("click", () => switchTab(btn.dataset.tab, true));
-      });
-
-      window.addEventListener("hashchange", () => {
-        const hash = (window.location.hash || "").replace("#", "").toLowerCase();
-        if (["link", "portofolio", "rekomendasi"].includes(hash)) {
-          switchTab(hash, false);
-        } else if (!hash) {
-          switchTab("link", false);
-        }
-      });
-
-      const searchInput = document.getElementById("affiliateSearchInput");
-      searchInput.addEventListener("input", (e) => {
-        kataKunciAfiliasi = e.target.value;
-        toggleClearSearchBtn();
-        renderAffiliateGrid();
-      });
-
-      document.getElementById("clearSearchBtn").addEventListener("click", () => {
-        kataKunciAfiliasi = "";
-        searchInput.value = "";
-        toggleClearSearchBtn();
-        renderAffiliateGrid();
-        searchInput.focus();
-      });
-
-      document.getElementById("closeModalBtn").addEventListener("click", closePortfolioModal);
-      document.getElementById("modalBackdrop").addEventListener("click", closePortfolioModal);
-      document.addEventListener("keydown", (e) => {
-        const modal = document.getElementById("portfolioModal");
-        if (e.key === "Escape" && !modal.classList.contains("hidden")) {
-          closePortfolioModal();
-        }
-      });
+        .replace(/'/g, "&#39;");
     }
   </script>
 </body>
