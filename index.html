@@ -278,6 +278,24 @@
       box-shadow: 2.5px 2.5px 0 #ec4899 !important;
     }
 
+    /* Wadah Sticky Nav agar konten yang di-scroll tidak mengintip di atas tab */
+    .sticky-nav-shell {
+      background-color: rgba(248, 250, 252, 0.92);
+      backdrop-filter: blur(12px);
+    }
+
+    html.dark .sticky-nav-shell {
+      background-color: rgba(2, 6, 23, 0.92);
+    }
+
+    html.comic-theme .sticky-nav-shell {
+      background-color: rgba(254, 252, 232, 0.96);
+    }
+
+    html.comic-theme.dark .sticky-nav-shell {
+      background-color: rgba(15, 10, 41, 0.96);
+    }
+
     /* =====================================================================
        MODE PREVIEW HP DI LAYAR DESKTOP (SIMULASI BIO INSTAGRAM)
     ===================================================================== */
@@ -286,6 +304,20 @@
       padding-left: 1rem !important;
       padding-right: 1rem !important;
       padding-top: 1rem !important;
+    }
+
+    html.force-mobile #desktopGrid {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 1.25rem !important;
+    }
+
+    html.force-mobile #desktopSidebar {
+      position: static !important;
+      max-height: none !important;
+      overflow: visible !important;
+      padding: 0 !important;
+      margin: 0 !important;
     }
 
     html.force-mobile #desktopGrid {
@@ -489,7 +521,7 @@
       <!-- ===================================================================
            KOLOM KIRI (SIDEBAR DESKTOP): PROFIL + MUSIC PLAYER
       =================================================================== -->
-      <aside id="desktopSidebar" class="lg:col-span-4 lg:sticky lg:top-6 space-y-4">
+      <aside id="desktopSidebar" class="lg:col-span-4 lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto no-scrollbar lg:p-2 lg:-m-2 space-y-4">
 
         <!-- HEADER PROFIL UTAMA (TERBUNGKUS KARTU RAPI DI SEMUA UKURAN LAYAR) -->
         <header id="profileHeaderCard" class="comic-card text-center p-5 rounded-3xl bg-white/85 dark:bg-slate-900/80 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-indigo-500/5 transition-all">
@@ -547,7 +579,7 @@
           </p>
 
           <!-- Baris Ikon Cepat Media Sosial -->
-          <div id="quickIconsContainer" class="mt-4 flex items-center justify-center flex-wrap gap-2"></div>
+          <div id="quickIconsContainer" class="mt-4 flex items-center justify-center flex-wrap gap-1.5"></div>
 
           <!-- Ringkasan Statistik Cepat Khusus Desktop -->
           <div class="desktop-only-stats hidden lg:grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-slate-200/70 dark:border-white/[0.08]">
@@ -762,10 +794,10 @@
       <div id="desktopMain" class="lg:col-span-8 flex flex-col min-w-0">
 
         <!-- =================================================================
-             NAVIGASI 3 TAB UTAMA (STICKY)
+             NAVIGASI 3 TAB UTAMA (STICKY BERSIH TANPA KONTEN MENGINTIP)
         ================================================================= -->
-        <nav aria-label="Navigasi Utama" class="sticky top-3 lg:top-6 z-30 mb-5">
-          <div class="comic-nav p-1.5 rounded-2xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-slate-900/5 grid grid-cols-3 gap-1 sm:gap-1.5">
+        <nav aria-label="Navigasi Utama" class="sticky top-0 z-30 pt-2 pb-2.5 -mt-2 -mx-2 px-2 mb-3 sticky-nav-shell rounded-b-3xl">
+          <div class="comic-nav p-1.5 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-slate-900/5 grid grid-cols-3 gap-1 sm:gap-1.5">
             <button
               id="tabBtn-link"
               type="button"
@@ -802,15 +834,15 @@
               <span class="truncate">Rekomendasi</span>
             </button>
           </div>
-
-          <!-- Petunjuk Pintasan Keyboard Khusus Desktop -->
-          <div id="desktopShortcutsBar" class="hidden lg:flex items-center justify-end gap-3 mt-2 px-1 text-[11px] text-slate-400 dark:text-slate-500">
-            <span>Pintasan cepat:</span>
-            <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 font-mono text-[10px] font-bold text-slate-600 dark:text-slate-300">1</kbd> Link</span>
-            <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 font-mono text-[10px] font-bold text-slate-600 dark:text-slate-300">2</kbd> Portofolio</span>
-            <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 font-mono text-[10px] font-bold text-slate-600 dark:text-slate-300">3</kbd> Rekomendasi</span>
-          </div>
         </nav>
+
+        <!-- Petunjuk Pintasan Keyboard Khusus Desktop (Di luar sticky nav agar tidak tertimpa kartu) -->
+        <div id="desktopShortcutsBar" class="hidden lg:flex items-center justify-end gap-3 mb-3 px-1 text-[11px] text-slate-400 dark:text-slate-500">
+          <span>Pintasan cepat:</span>
+          <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 font-mono text-[10px] font-bold text-slate-600 dark:text-slate-300">1</kbd> Link</span>
+          <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 font-mono text-[10px] font-bold text-slate-600 dark:text-slate-300">2</kbd> Portofolio</span>
+          <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 font-mono text-[10px] font-bold text-slate-600 dark:text-slate-300">3</kbd> Rekomendasi</span>
+        </div>
 
         <!-- =================================================================
              KONTEN UTAMA 3 PANEL TAB
@@ -865,22 +897,22 @@
             <div id="socialLinksList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
 
             <!-- Kartu CTA Kolaborasi (Tanpa Nomor WA demi Privasi) -->
-            <div id="ctaCollabCard" class="comic-card rounded-3xl p-4 sm:p-5 bg-gradient-to-br from-indigo-600/10 via-violet-500/10 to-cyan-500/10 border border-indigo-500/20 dark:border-indigo-400/20 text-center xl:flex xl:items-center xl:justify-between xl:text-left gap-4">
-              <div class="min-w-0">
+            <div id="ctaCollabCard" class="comic-card rounded-3xl p-4 sm:p-5 bg-gradient-to-br from-indigo-600/10 via-violet-500/10 to-cyan-500/10 border border-indigo-500/20 dark:border-indigo-400/20 flex flex-col xl:flex-row xl:items-center xl:justify-between text-center xl:text-left gap-4">
+              <div class="flex-1 min-w-0">
                 <p class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 mb-1">
                   Punya ide proyek aplikasi, 3D visual, atau kolaborasi NiftyGlitch?
                 </p>
-                <p class="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 mb-3.5 xl:mb-0">
+                <p class="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400">
                   Langsung hubungi lewat email bisnis atau DM Instagram, mari kita wujudkan bareng!
                 </p>
               </div>
               <div class="flex items-center justify-center xl:justify-end flex-wrap gap-2 shrink-0">
                 <a
                   href="mailto:shiroyuuki127@gmail.com?subject=Diskusi%20Proyek%20%2F%20Kolaborasi%20-%20Muh%20Fauzan"
-                  class="comic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-cyan-500 text-white text-xs font-bold shadow-md shadow-indigo-500/25 hover:brightness-110 active:scale-95 transition-all"
+                  class="comic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-cyan-500 text-white text-xs font-bold shadow-md shadow-indigo-500/25 hover:brightness-110 active:scale-95 transition-all whitespace-nowrap"
                 >
                   <span>Kirim Email Bisnis</span>
-                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                  <svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                   </svg>
                 </a>
@@ -888,12 +920,12 @@
                   href="https://www.instagram.com/zaelthyr?dmpr=MW9pMG1hbDZlaXByOQ=="
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="comic-btn inline-flex items-center gap-1.5 px-4 py-2.5 rounded-2xl bg-white/90 dark:bg-slate-800 text-slate-800 dark:text-white border border-slate-200 dark:border-white/15 text-xs font-bold shadow-sm hover:bg-slate-100 dark:hover:bg-slate-700 active:scale-95 transition-all"
+                  class="comic-btn inline-flex items-center gap-1.5 px-4 py-2.5 rounded-2xl bg-white/90 dark:bg-slate-800 text-slate-800 dark:text-white border border-slate-200 dark:border-white/15 text-xs font-bold shadow-sm hover:bg-slate-100 dark:hover:bg-slate-700 active:scale-95 transition-all whitespace-nowrap"
                 >
                   <span>DM Instagram</span>
                 </a>
-            <!-- Grid Kartu Portofolio (1 Kolom HP Super Kecil, 2 Kolom HP/Tablet, 3 Kolom Desktop Lebar) -->
-            <div id="portfolioGrid" class="grid grid-cols-1 min-[360px]:grid-cols-2 xl:grid-cols-3 gap-3.5"></div>
+              </div>
+            </div>
           </section>
 
           <!-- ===============================================================
@@ -917,8 +949,8 @@
             <!-- Filter Kategori Portofolio -->
             <div id="portfolioFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1"></div>
 
-            <!-- Grid Kartu Portofolio (2 Kolom HP/Tablet, 3 Kolom Desktop Lebar) -->
-            <div id="portfolioGrid" class="grid grid-cols-2 xl:grid-cols-3 gap-3.5"></div>
+            <!-- Grid Kartu Portofolio (1 Kolom HP Super Kecil, 2 Kolom HP/Tablet, 3 Kolom Desktop Lebar) -->
+            <div id="portfolioGrid" class="grid grid-cols-1 min-[380px]:grid-cols-2 xl:grid-cols-3 gap-3.5"></div>
           </section>
 
           <!-- ===============================================================
@@ -1563,9 +1595,9 @@
             ${item.url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener noreferrer"'}
             title="${item.nama}"
             aria-label="${item.nama}"
-            class="comic-btn w-9 h-9 rounded-2xl bg-slate-100/90 dark:bg-white/[0.06] border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-cyan-400 hover:-translate-y-0.5 flex items-center justify-center shadow-sm transition-all"
+            class="comic-btn w-8 h-8 rounded-xl bg-slate-100/90 dark:bg-white/[0.06] border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-cyan-400 hover:-translate-y-0.5 flex items-center justify-center shadow-sm transition-all"
           >
-            ${getSocialIconSvg(item.ikon, "w-4 h-4")}
+            ${getSocialIconSvg(item.ikon, "w-3.5 h-3.5")}
           </a>
         `
         )
