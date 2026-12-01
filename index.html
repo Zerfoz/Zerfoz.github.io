@@ -1258,27 +1258,32 @@
       {
         judul: "C'EST LA VIE (Official Audio)",
         artis: "imnotvrycreative, raftheartist",
+        durasi: "3:02",
         youtubeUrl: "https://youtu.be/AYv_yptRIqQ?si=U8dnPWH_y0oLhacI"
       },
       {
-        judul: "Synthwave Radio — Coding & 3D Vibe",
-        artis: "Lofi Girl • Chill Synth",
-        youtubeUrl: "https://www.youtube.com/watch?v=4xDzrJKXOOY"
+        judul: "Disenchanted",
+        artis: "My Chemical Romance",
+        durasi: "4:55",
+        youtubeUrl: "https://youtu.be/3sK867WywP8?si=AMzvsyGGTlGbv1Bi"
       },
       {
-        judul: "Lofi Hip Hop Beats — Focus & Study",
-        artis: "Lofi Girl • Relaxing Beats",
-        youtubeUrl: "https://www.youtube.com/watch?v=jfKfPfyJRdk"
+        judul: "Face To Face",
+        artis: "Ruel",
+        durasi: "3:56",
+        youtubeUrl: "https://youtu.be/r5Z741PC9_c?si=zDMNWdj2taceEvH_"
       },
       {
-        judul: "Cartoon, Jéja — On & On (feat. Daniel Levi)",
-        artis: "NCS • Upbeat Electronic",
-        youtubeUrl: "https://www.youtube.com/watch?v=K4DyBUG242c"
+        judul: "Teh Hijau",
+        artis: "TULUS",
+        durasi: "3:31",
+        youtubeUrl: "https://youtu.be/RO75uUZiAw0?si=FURPj21SB2gTDVIZ"
       },
       {
-        judul: "Best of Lofi Hip Hop — Late Night Coding",
-        artis: "Lofi Girl • Mix",
-        youtubeUrl: "https://www.youtube.com/watch?v=n61ULEU7CO0"
+        judul: "Sesi Potret",
+        artis: "eńau feat. Ari Lesmana",
+        durasi: "5:06",
+        youtubeUrl: "https://youtu.be/Nskf70DMR60?si=u-cWtPD8bhvHl0wi"
       }
     ];
 
@@ -1639,7 +1644,7 @@
       document.getElementById("musicPlaylistLabel").textContent = `Playlist (${DAFTAR_MUSIK.length} Lagu)`;
       document.getElementById("musicCurrentTime").textContent = "0:00";
       document.getElementById("musicProgressFill").style.width = "0%";
-      document.getElementById("musicDuration").textContent = index === 0 ? "3:02" : "--:--";
+      document.getElementById("musicDuration").textContent = track.durasi || "--:--";
 
       renderMusicPlaylist();
     }
