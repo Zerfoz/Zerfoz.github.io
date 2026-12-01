@@ -36,7 +36,7 @@
 
     body {
       font-family: 'Inter', sans-serif;
-      overflow-x: hidden;
+      overflow-x: clip;
       -webkit-tap-highlight-color: transparent;
     }
 
@@ -765,41 +765,41 @@
              NAVIGASI 3 TAB UTAMA (STICKY)
         ================================================================= -->
         <nav aria-label="Navigasi Utama" class="sticky top-3 lg:top-6 z-30 mb-5">
-          <div class="comic-nav p-1.5 rounded-2xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-slate-900/5 grid grid-cols-3 gap-1.5">
+          <div class="comic-nav p-1.5 rounded-2xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-lg shadow-slate-900/5 grid grid-cols-3 gap-1 sm:gap-1.5">
             <button
               id="tabBtn-link"
               type="button"
               onclick="switchTab('link')"
-              class="tab-btn py-2.5 px-1.5 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
+              class="tab-btn min-w-0 py-2.5 px-1 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
             >
               <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
               </svg>
-              <span>Link</span>
+              <span class="truncate">Link</span>
             </button>
 
             <button
               id="tabBtn-portofolio"
               type="button"
               onclick="switchTab('portofolio')"
-              class="tab-btn py-2.5 px-1.5 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
+              class="tab-btn min-w-0 py-2.5 px-1 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
             >
               <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
               </svg>
-              <span>Portofolio</span>
+              <span class="truncate">Portofolio</span>
             </button>
 
             <button
               id="tabBtn-rekomendasi"
               type="button"
               onclick="switchTab('rekomendasi')"
-              class="tab-btn py-2.5 px-1.5 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
+              class="tab-btn min-w-0 py-2.5 px-1 sm:px-3 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap transition-all"
             >
               <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
               </svg>
-              <span>Rekomendasi</span>
+              <span class="truncate">Rekomendasi</span>
             </button>
           </div>
 
@@ -849,7 +849,7 @@
                 </div>
 
                 <!-- Grid Tombol Media Sosial NiftyGlitch (Simetris Tanpa Celah Kosong) -->
-                <div id="brandSocialGrid" class="relative grid grid-cols-2 gap-2.5"></div>
+                <div id="brandSocialGrid" class="relative grid grid-cols-1 min-[360px]:grid-cols-2 gap-2.5"></div>
               </div>
             </div>
 
@@ -892,8 +892,8 @@
                 >
                   <span>DM Instagram</span>
                 </a>
-              </div>
-            </div>
+            <!-- Grid Kartu Portofolio (1 Kolom HP Super Kecil, 2 Kolom HP/Tablet, 3 Kolom Desktop Lebar) -->
+            <div id="portfolioGrid" class="grid grid-cols-1 min-[360px]:grid-cols-2 xl:grid-cols-3 gap-3.5"></div>
           </section>
 
           <!-- ===============================================================
@@ -1010,9 +1010,9 @@
   ======================================================================= -->
   <div id="portfolioModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
     <div id="portfolioModalBackdrop" class="absolute inset-0"></div>
-    <div class="comic-card relative z-10 w-full max-w-md md:max-w-xl rounded-3xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/15 shadow-2xl">
+    <div class="comic-card relative z-10 w-full max-w-md md:max-w-xl max-h-[90vh] overflow-y-auto rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/15 shadow-2xl">
       <!-- Visual Header Modal -->
-      <div id="modalVisual" class="relative h-48 md:h-56 flex items-center justify-center overflow-hidden">
+      <div id="modalVisual" class="relative h-44 sm:h-48 md:h-56 flex items-center justify-center overflow-hidden rounded-t-3xl shrink-0">
         <div id="modalArtwork" class="scale-125"></div>
         <button
           id="closeModalBtn"
@@ -1584,7 +1584,7 @@
           <a
             href="${s.url}"
             ${s.url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener noreferrer"'}
-            class="comic-btn ${s.fullWidth ? "col-span-2" : ""} flex items-center justify-between gap-2.5 px-3 py-2.5 rounded-2xl border ${s.warnaBg} transition-all active:scale-95"
+            class="comic-btn ${s.fullWidth ? "min-[360px]:col-span-2" : ""} flex items-center justify-between gap-2.5 px-3 py-2.5 rounded-2xl border ${s.warnaBg} transition-all active:scale-95"
           >
             <div class="flex items-center gap-2.5 min-w-0">
               <div class="shrink-0">
@@ -1803,7 +1803,7 @@
       if (!item) return;
 
       const visual = document.getElementById("modalVisual");
-      visual.className = `relative h-48 md:h-56 flex items-center justify-center overflow-hidden ${item.gradientClass}`;
+      visual.className = `relative h-44 sm:h-48 md:h-56 flex items-center justify-center overflow-hidden rounded-t-3xl shrink-0 ${item.gradientClass}`;
       document.getElementById("modalArtwork").innerHTML = item.svgArt;
       document.getElementById("modalCategory").textContent = item.kategori;
       document.getElementById("modalTitle").textContent = item.judul;
